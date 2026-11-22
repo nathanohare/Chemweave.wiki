@@ -2,18 +2,19 @@ Chemweave is a free program for drawing chemical structures and putting them to 
 
 ## Start here
 
-- **[Getting started](Getting-Started)**: install the program (Windows, macOS, Linux), find your way round the window, open your ChemDraw files, save.
-- **[Keyboard and mouse](Keyboard-and-Mouse)**: every hotkey, how to change them, what Shift, Ctrl and Alt do while you drag, and what each mouse pointer means.
+- **[Getting started](Getting-Started)**: install the program (Windows, macOS, Linux), find your way around the window, open your ChemDraw files, save.
+- **[Keyboard and mouse](Keyboard-and-Mouse)**: the keyboard shortcuts of the Canvas and of the other modes, how to change them, what Shift, Ctrl and Alt do while you drag, and what each mouse pointer means.
 
-## The five modes
+## The modes
 
 | | Mode | What it is for | Saves as |
 |---|---|---|---|
-| <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/drawing.png" width="220" alt=""> | **[Canvas](Canvas)** (Chemistry) | Structures and reaction schemes, drawn with ChemDraw's tools and hotkeys, with formula, masses and stereo worked out as you draw | `.cdxml` (ChemDraw) |
+| <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/drawing.png" width="220" alt=""> | **[Canvas](Canvas)** (Chemistry) | Structures and reaction schemes, drawn with ChemDraw's tools and keyboard shortcuts, with formula, masses and stereo worked out as you draw | `.cdxml` (ChemDraw) |
 | <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/slides.png" width="220" alt=""> | **[Presentation](Presentation)** (Slideshow) | Talks and group meetings: layouts, templates, transitions, animations, presenter view | `.pptx` (PowerPoint) |
 | <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/sheet.png" width="220" alt=""> | **[Spreadsheet](Spreadsheet)** (Tables, Charts, and Dashboards) | Tables of compounds: structures in cells, formula and mass columns, charts, isotope patterns, dashboards | `.xlsx` (Excel) |
 | <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/document.png" width="220" alt=""> | **[Document](Document)** (Text document) | Reports, theses and experimentals: styles, structures in the text, captions, references, tracked changes, equations | `.docx` (Word) |
 | <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/design.png" width="220" alt=""> | **[Design](Design)** (Posters, Graphical abstracts, Figures) | TOC graphics, graphical abstracts, posters and flowcharts, with a shape library that includes lab glassware, and about 7,000 icons with lab and hazard signs | `.pptx` (one page) |
+| <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/si-project.png" width="220" alt=""> | **[SI Project](SI-Project)** (Supporting Information) | The Supporting Information of a paper: compounds with their procedures, NMR, HRMS and spectra, checked as you enter them and compiled as a document or PDF. Desktop app only | a project folder (shared with Chem SI Assistant) |
 
 Structures stay editable in every kind of file: double-click one on a slide, in a cell or in a document to change it with the drawing tools.
 
@@ -24,6 +25,9 @@ Structures stay editable in every kind of file: double-click one on a slide, in 
 - **[Troubleshooting](Troubleshooting)**: the program won't install or start, a damaged settings file, work that seems lost, where settings and recovery copies are kept.
 - **[Feedback, problems and ideas](Feedback)**: how to send a feature request or report a problem from inside the program (**Help ▸ Send Feedback…**).
 - **[For developers](For-Developers)**: running it from the source code, how releases are made, and where things are in the code.
+
+
+[Getting started](Getting-Started) →
 
 ---
 

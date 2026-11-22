@@ -42,6 +42,9 @@ Each find says the file, where in it (the drawing, slide 3, figure 2, `Sheet1!B4
 
 Files read once aren't read again until they change, so searching the same folder a second time is quick. That index is kept on this computer only. Up to 20,000 files are searched at a time; pick a smaller folder for more.
 
+
+← [SI Project](SI-Project) · [Files and sharing](Files-and-Sharing) →
+
 ---
 
 <sub>This page is made from [docs/guide/libraries.md](https://github.com/nathanohare/Chemweave/blob/main/docs/guide/libraries.md) in the repository. To change it, edit that file: the wiki is rebuilt from it after each update, which replaces edits made here.</sub>

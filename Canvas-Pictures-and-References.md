@@ -1,6 +1,7 @@
-← [Analysis panel](Canvas-Analysis-Panel) · [Canvas](Canvas) · [Ribbon, toolboxes and right-click menu](Canvas-Ribbon-and-Toolboxes) →
+← [Analysis panel](Canvas-Analysis-Panel) · [Canvas](Canvas) · [Toolboxes and right-click menu](Canvas-Toolboxes) →
 
 ## Structures from pictures and hand drawings
+
 
 **File ▸ Import ▸ Import Structures from Picture…** reads the structures in a picture and places them as real, editable structures: a photo or scan of a hand drawing, a screenshot, or a figure saved from a paper. With a picture selected on the drawing, it reads that picture instead (also on the picture's right-click menu: **Read Structure from Picture…**). **File ▸ Import ▸ Paste Picture as Structure** reads a picture on the clipboard, such as a screenshot of a paper.
 
@@ -16,14 +17,14 @@ Two readers can read pictures:
 
 ## Pictures and tables
 
-**Insert ▸ Picture…** puts a picture on the drawing (or drop a picture file on it). Drag a corner to resize it; it keeps its proportions unless you hold Alt. **Insert ▸ Picture Tools ▸ Crop Picture** crops it. **Insert ▸ Table…** adds an ACS-style table (rules above and below the heading row and under the last row) of the rows and columns you ask for; double-click a cell to type in it, and use the Style panel to change its lines, rows and columns (each column can line up left, centered or right; new tables start centered). Drag a structure into a cell to put it there: the cell grows to fit it, it sits centered at the top of the cell with any text under it, and it moves with the table. Drag it out to remove it of the cell.
+**Insert ▸ Picture…** puts a picture on the drawing (or drop a picture file on it). Drag a corner to resize it; it keeps its proportions unless you hold Alt. **Insert ▸ Picture Tools ▸ Crop Picture** crops it. **Insert ▸ Table…** adds an ACS-style table (rules above and below the heading row and under the last row) of the rows and columns you ask for; double-click a cell to type in it, and use the Style panel to change its lines, rows and columns (each column can line up left, centered or right; new tables start centered). Drag a structure into a cell to put it there: the cell grows to fit it, it sits centered at the top of the cell with any text under it, and it moves with the table. Drag it out to remove it from the cell.
 
 ## References as text
 
-**Insert ▸ Formatted Reference…** puts references on the canvas as formatted text: check them in any open document or presentation (or look one up with **By DOI…**), pick the citation style, write them in full or short (journal, year, volume, page), and number them if you like. The text is ordinary text afterwards. **Insert ▸ Reference Manager…** shows the references of every open file.
+**Insert ▸ References ▸ Formatted Reference…** puts references on the canvas as formatted text: check them in any open document or presentation (or look one up with **By DOI…**), pick the citation style, write them in full or short (journal, year, volume, page), and number them if you like. The text is ordinary text afterwards. **Insert ▸ Reference Manager…** shows the references of every open file.
 
 
-← [Analysis panel](Canvas-Analysis-Panel) · [Canvas](Canvas) · [Ribbon, toolboxes and right-click menu](Canvas-Ribbon-and-Toolboxes) →
+← [Analysis panel](Canvas-Analysis-Panel) · [Canvas](Canvas) · [Toolboxes and right-click menu](Canvas-Toolboxes) →
 
 ---
 

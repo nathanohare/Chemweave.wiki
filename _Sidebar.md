@@ -6,9 +6,10 @@
 - [Getting started](Getting-Started)
 - [Keyboard and mouse](Keyboard-and-Mouse)
 
-**The five modes**
+**The modes**
 
 - [Canvas](Canvas)
+  - [Ribbon](Canvas-Ribbon)
   - [Toolbox](Canvas-Toolbox)
   - [Text and captions](Canvas-Text-and-Captions)
   - [Moving and rotating](Canvas-Moving-and-Rotating)
@@ -17,11 +18,12 @@
   - [Page, styles and colors](Canvas-Page-and-Styles)
   - [Analysis panel](Canvas-Analysis-Panel)
   - [Pictures, hand drawings and references](Canvas-Pictures-and-References)
-  - [Ribbon, toolboxes and right-click menu](Canvas-Ribbon-and-Toolboxes)
+  - [Toolboxes and right-click menu](Canvas-Toolboxes)
 - [Presentation](Presentation)
 - [Spreadsheet](Spreadsheet)
 - [Document](Document)
 - [Design](Design)
+- [SI Project](SI-Project)
 
 **Everything else**
 

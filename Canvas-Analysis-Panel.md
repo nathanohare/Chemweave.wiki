@@ -1,8 +1,14 @@
 ← [Page, styles and colors](Canvas-Page-and-Styles) · [Canvas](Canvas) · [Pictures, hand drawings and references](Canvas-Pictures-and-References) →
 
+**On this page**
+
+- [The Analysis panel](#the-analysis-panel): [Choosing what the panel shows](#choosing-what-the-panel-shows) · [Predicted NMR](#predicted-nmr)
+- [Mass fragmentation](#mass-fragmentation)
+
 ## The Analysis panel
 
-Select a structure and the **Analysis** panel shows the list below. In the Canvas it drops down from the **Analysis** box at the right end of the ribbon (see [The Canvas ribbon](Canvas-Ribbon-and-Toolboxes#the-canvas-ribbon)); in the other modes it is in the side panel on the right.
+
+Select a structure and the **Analysis** panel shows the list below. In the Canvas it drops down from the **Analysis** box at the right end of the ribbon (see [The Canvas ribbon](Canvas-Ribbon#the-canvas-ribbon)); in the other modes it is in the side panel on the right.
 
 - its formula, with its systematic name after it (see [Structure to Name](Canvas-Chemistry-Menu#structure-to-name)). The namer starts automatically a few seconds after the first structure is analyzed;
 - exact mass and molecular weight;
@@ -31,14 +37,15 @@ The gear at the top of the panel customizes it in place: each row gets a grip to
 
 - **Panel rows**: the same rows, plus the decimal places of the exact mass, MW, m/z and elemental analysis, the units for temperatures (°C, °F, K) and vapor pressure (kPa, mmHg, Pa, bar), whether names are calculated automatically, and whether each structure is looked up on PubChem automatically for its measured values (off at first: it sends the structure's SMILES to PubChem).
 - **Add Lab Calculation…**: a row that calculates an amount of what is selected, given in mmol, mol, equiv (with the reaction's scale), mg, g, µL or mL. Choose what it shows (the mass, the neat volume from the density, the amount in mmol, the volume of a solution of a given molarity) and to how many significant figures, and whether it appears in the panel, the ribbon box and attached descriptors.
-- **Ribbon box**: the three lines under the formula in the Canvas ribbon's Analysis box (full-size ribbon), and the one value beside it in the Simplified ribbon. Any row can go there.
+- **Ribbon box**: the three lines under the formula in the Canvas ribbon's Analysis box (Classic ribbon), and the one value beside it in the Simplified ribbon. Any row can go there.
 - **Attached descriptors**: what **Attach descriptors** puts under a structure, in what order, the words before each value ("Exact Mass:") and its decimal places, with a preview. Descriptors already in a drawing keep what they show; the Style panel changes one structure's.
 
 With nothing selected, the panel shows the structure you last drew on. Clearing the selection (clicking empty space, or Undo back to nothing selected) clears the panel until you draw again.
 
-**Look up on PubChem** (needs the internet) sends the structure to PubChem, the free NIH database, and shows its common and IUPAC names, CAS number(s), its CID (click it to open the PubChem page), GHS hazards (signal word, pictograms and H statements) and measured physical data. **Name caption**, **CAS caption** and **Hazards caption** put that information under the structure. A structure is only sent when you click the button; nothing is looked up on its own.
+**Look up on PubChem** (needs the internet) sends the structure to PubChem, the free NIH database, and shows its common and IUPAC names, CAS number(s), its CID (click it to open the PubChem page), GHS hazards (signal word, pictograms and H statements) and measured physical data. **Name caption**, **CAS caption** and **Hazards caption** put that information under the structure. A structure is only sent when you click the button, unless you turn on the automatic lookup in **Settings ▸ Analysis** (off at first).
 
 ### Predicted NMR
+
 
 **NMR (predicted)** in the Analysis panel lists the predicted shifts for the structure, one nucleus at a time (pick ¹H or ¹³C, and the solvent; ¹⁹F and ³¹P appear too when the structure has fluorine or phosphorus). Each row gives the shift with its expected error (±), the number of hydrogens or carbons, and the atoms (numbered as on the drawing with **Show on Drawing ▸ Atom Numbers**). For ¹H, the **Mult., J (Hz)** column gives the predicted multiplicity and coupling constants, and **Peak Report** and **Copy as SI Text** write them the way an SI does: δ 6.31 (dt, *J* = 15.5, 6.8 Hz, 1H). ¹⁹F and ³¹P shifts come from atoms with the same surroundings in NMRShiftDB2 and published lists (NMRexp); Peak Report and Copy as SI Text add their lines (¹⁹F at 376 MHz and ³¹P at 162 MHz for a 400 MHz instrument), as proton-decoupled shifts without couplings. When the two protons of a CH2 differ (next to a stereocenter, or on a ring), they are listed as two rows, downfield first, on every quality; which proton is which is not predicted. OH, NH and SH protons are not predicted, since their shifts move with concentration, water and temperature; they are left out of the list, the spectrum and the SI text (the **i** by **δ (ppm)** says so). Check Data still matches a measured OH or NH peak to its group.
 
@@ -58,7 +65,7 @@ In a crowded group (long alkyl chains, cages), the weakest long-range couplings 
 
 Peaks on the predicted spectrum carry labels. In **Settings ▸ NMR Prediction**, pick any of the atoms, the shift (a range for a multiplet), the multiplicity, the number of H and the *J* values, the label size, and where the labels go: above each peak one part per line, all on one line along the top, or upright. With **show only the first part** checked, each peak shows just its first part until you hover it.
 
-**Check Data** compares your measured peak list with the prediction. Paste the list as an SI writes it, for example `1H NMR (400 MHz, CDCl3) δ 7.30 (d, J = 8.7 Hz, 2H), …` (a ¹H and a ¹³C list in one paragraph both count) and click **Check**. Each measured peak is matched to the atoms it most likely belongs to, and the panel lists what needs a style:
+**Check Data** compares your measured peak list with the prediction. Paste the list as an SI writes it, for example `1H NMR (400 MHz, CDCl3) δ 7.30 (d, J = 8.7 Hz, 2H), …` (a ¹H and a ¹³C list in one paragraph both count) and click **Check**. Each measured peak is matched to the atoms it most likely belongs to, and the panel lists what needs a look:
 
 - how many predicted signals were found, and whether the integrals add up to the structure's hydrogens;
 - peaks with no match in the structure, named when they sit on the solvent's residual or water peak, or a shift in a table you imported into the Knowledge Base (such as your copy of a published impurity table);

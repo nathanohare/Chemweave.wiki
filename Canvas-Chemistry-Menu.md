@@ -1,6 +1,9 @@
 ← [Moving and rotating](Canvas-Moving-and-Rotating) · [Canvas](Canvas) · [Reactions and schemes](Canvas-Reactions-and-Schemes) →
 
-**On this page:** [Tidying and checking](#tidying-and-checking) · [Labels and groups](#labels-and-groups) · [Frames, highlights and fills](#frames-highlights-and-fills) · [Labeling a structure](#labeling-a-structure) · [Stereochemistry](#stereochemistry) · [Polymers and R-groups](#polymers-and-r-groups) · [Structure to Name](#structure-to-name) · [3-D model](#3-d-model) · [Newman and sawhorse projections](#newman-and-sawhorse-projections) · [PubChem](#pubchem) · [CAS RNs](#cas-rns) · [Knowledge Base](#knowledge-base)
+**On this page**
+
+- [The Chemistry menu](#the-chemistry-menu): [Tidying and checking](#tidying-and-checking) · [Labels and groups](#labels-and-groups) · [Frames, highlights and fills](#frames-highlights-and-fills) · [Labeling a structure](#labeling-a-structure) · [Stereochemistry](#stereochemistry) · [Polymers and R-groups](#polymers-and-r-groups) · [Structure to Name](#structure-to-name) · [3-D model](#3-d-model) · [Newman and sawhorse projections](#newman-and-sawhorse-projections) · [PubChem](#pubchem) · [CAS RNs](#cas-rns) · [Knowledge Base](#knowledge-base)
+- [Warnings](#warnings)
 
 ## The Chemistry menu
 
@@ -24,12 +27,20 @@
 
 ### Labels and groups
 
+
 - **Contract Label…**: turns a selected group into one label (such as PMP) that keeps its chemistry. ChemDraw opens it as a contracted label.
 - **Expand Label**: the other way around: the selected labels drawn out as atoms and bonds (ligands on a metal from their templates). **Expand Label Fully** draws out the labels that brings in too (PPh2 down to its phenyls). See [Metal complexes](Canvas-Toolbox#metal-complexes).
 - **Define Abbreviation…**: select a group that hangs off a structure by one bond and give it a name. Typing that name as a label anywhere then counts as the full group for formula and mass. **Delete Abbreviation…** removes one.
 - **Insert ▸ Structure from Name or SMILES…** (Ctrl+Shift+N; its window is called Name to Structure): type a systematic, CAS-style or common name and the structure is drawn. Select a caption holding a name first to turn the caption into the structure. Names are read on your computer, so this works offline; names it can't read (DMAP, DIPEA) are looked up on PubChem unless you turn that off in **Settings ▸ Online**. You can type a CAS RN (50-78-2) too; see [CAS RNs](Canvas-Chemistry-Menu#cas-rns). When a name can't be read, the window says so, underlines the part the name reader stopped at, and keeps the reader's own explanation under **Details**.
 
+![Typing an IUPAC name into Name to Structure draws ibuprofen, and the Analysis box shows its formula and masses](https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/name-to-structure.gif)
+
 ### Frames, highlights and fills
+
+
+![A frame around a structure grows as bonds are added with keyboard shortcuts, and moves with it when it is dragged](https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/frames.gif)
+
+![Estrone with each ring filled differently (gradient, hatching, dots, solid), and a kinase inhibitor with its parts highlighted in round, diamond and square shapes](https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/ring-fills.png)
 
 - **Add Frame**: draws a box around the selection that grows, shrinks and moves with what is inside. Click the frame to set the gap across and up and down in the Style panel, clear **Fit around its contents** to stop it following, or click **Fit now**. Dragging a corner by hand also stops it following.
 - **Highlight**: a soft band of color (yellow to start) behind the selected atoms and bonds. With highlighted atoms selected, the Style panel sets the color, **Highlight shape** (round or straight), **Smooth outline** (round) or **Highlight ends** (straight), **Center on double bonds**, **Highlight size (%)**, **Grow around atom labels**, a shadow and soft edges. **Remove Highlight** removes it.
@@ -49,9 +60,10 @@
 - **Add Caption**: an empty caption under the structure, ready to type.
 - **Attach Descriptors (Formula, Mass)**: the formula and masses under the structure. They follow it when you move it and update when you change it. Select them to choose the side and gap, which values are shown (formula, exact mass, MW, m/z, elemental analysis, HRMS) and the ion, or clear **Update when the structure changes** to keep text you typed yourself.
 
-These follow the structure when it moves. Several stack up: ID label first, then caption, then descriptors. New ones take the look and place set for ID labels and for linked captions in **File ▸ Drawing Style**. Select one to change it in the Style panel: **Kind** makes it an ID label or a caption, **Sits** and **Gap** move it, and **Alignment** above or below the structure also lines it up there (Center puts it in the middle, or under the structure's focal point if it has one; Left and Right line up its edge with the structure's). **Reset to Default Look** gives it the drawing style's look and place again.
+These follow the structure when it moves. Several stack up: ID label first, then caption, then descriptors. New ones take the look and place set for ID labels and for linked captions in **File ▸ Drawing Style**. Select one to change it in the Style panel: **Kind** makes it an ID label or a caption, **Sits** and **Gap** move it, and **Alignment** above or below the structure also lines it up there (Center puts it in the middle, or under the structure's focal point if it has one; Left and Right line up its edge with the structure's). **Reset to Default Style** gives it the drawing style's formatting and position again.
 
 ### Stereochemistry
+
 
 R/S and E/Z are calculated for every structure as you draw.
 
@@ -64,10 +76,12 @@ R/S and E/Z are calculated for every structure as you draw.
 
 ### Polymers and R-groups
 
+
 - **Polymer or Repeat Brackets (n, ×3)…**: put square brackets around a repeat unit with the bracket tool, select both brackets, and type `n` for a polymer or a number for a group repeated that many times. The Analysis panel then shows the formula as end groups plus the repeat unit.
 - **R-Group Table…**: draw a core with R1, R2 (or R, X, Ar) as labels, select it and choose this. Type one compound per line, its groups separated by commas (`Me, H`), or paste cells from Excel. You can set a compound number (2 gives 2a, 2b, 2c…), choose whether formula and MW are calculated, and add columns to fill in yourself (`Yield (%), ee (%)`). The table goes under the structure; double-click a cell to change it.
 
 ### Structure to Name
+
 
 **Chemistry ▸ Look Up ▸ Structure to Name** (also on the right-click menu of a structure) puts the systematic (IUPAC) name of each selected structure under it, as a caption tied to the structure. The name is calculated on your computer by OpenClatura, a free rule-based namer that follows the IUPAC 2013 recommendations, so it works offline. Every name is then read back with the name reader (OPSIN), and it is given only if it reads back as exactly the structure you drew, stereochemistry and charges included; if not, you are told there is no confirmed name rather than given a wrong one. Stereodescriptors, *N*-locants, indicated hydrogen and fusion letters are set in italics, and brackets are nested the IUPAC way, ( ) inside [ ] inside { }.
 
@@ -75,14 +89,15 @@ The namer loads automatically a few seconds after the first structure is analyze
 
 ### 3-D model
 
-**Chemistry ▸ Look Up ▸ 3-D Model…** (also on the right-click menu of a structure) builds the selected structure in 3-D in a window of its own. The conformers come from OpenChemLib's torsion library and each is relaxed with the MMFF94s+ force field, lowest energy first; **‹** and **›** step through them, with each one's energy above the lowest. The model starts turned to look like your drawing.
+
+**Chemistry ▸ Look Up ▸ 3-D Model…** (also on the right-click menu of a structure) builds the selected structure in 3-D in a window of its own. It opens on the lowest-energy conformer; **‹** and **›** step through the others, with each one's energy above the lowest (how they are found is described below). The model starts turned to look like your drawing.
 
 - Drag to turn it, Shift+drag (or the right button) to move it, the wheel to zoom, the arrow keys to turn it in steps, and double-click to go back to the drawing's view. **Spin** turns it slowly.
 - Draw it as **Ball and stick**, **Sticks**, **Wire** or **Space filling**, with or without hydrogens and element labels.
 - **Place on Page** turns the drawn structure to match the view (one undoable step): bonds nearer you go in front where two cross, and each stereocenter gets a wedge or hashed wedge that reads right from that angle (in a crowded ring fusion, on a drawn H). The structure also keeps its 3-D positions in the CDXML file, so two placed views of one molecule with an arrow between them turn into each other in a reaction animation. From most angles some atoms would land on top of each other, or on a bond, once the structure is flat on the page, so the model is first turned the least it takes to keep them apart (usually 10–20°, at most 45°; the window says by how much), or to its cleanest view when no view that near will do. If a bond points almost straight at you, so a stereocenter can't be shown clearly, the step is taken back and the window says so: turn the model a little and place it again.
 - **Best View** turns the model to the view that draws most cleanly: no atoms on top of each other, then the fewest crossing bonds, then the flattest, turned in the page to lie like your drawing.
 - **Copy Picture** copies the view as a PNG (three times the window's size); **Copy MOL** copies the conformer as a 3-D molfile with hydrogens, for Chem3D, Avogadro, PyMOL or a calculation.
-- The conformers come from one of three methods, chosen on the switch under the model, from fastest to most reliable. A note under the switch says what the chosen method does and what it found, and each result is kept, so you can switch back. The list below it ranks the conformers: **ΔE** is each one's energy above the lowest (kcal/mol), and **Population** its Boltzmann population at 25 °C among those listed. Click a row, or use the arrow keys, to show that conformer. The window opens with **Quick**: about a dozen likely conformers, each relaxed with the MMFF94s+ force field.
+- The conformers come from one of three methods, chosen on the switch under the model, from fastest to most reliable. A note under the switch says what the chosen method does and what it found, and each result is kept, so you can switch back. The list below it ranks the conformers: **ΔE** is each one's energy above the lowest (kcal/mol), and **Population** its Boltzmann population at 25 °C among those listed. Click a row, or use the arrow keys, to show that conformer. The window opens with **Quick**: about a dozen likely conformers from OpenChemLib's torsion library, each relaxed with the MMFF94s+ force field.
   - **Full Search** runs a wider search: 200 starting conformers to begin with (you can choose 10 to 2000), each relaxed with MMFF94s+. Two that come out the same shape (heavy-atom RMSD under 0.5 Å after fitting one onto the other, within 0.1 kcal/mol) are kept once, and so are copies that differ only by a mirror or by swapping equivalent atoms (the two methyls of an isopropyl, a phenyl ring flipped over): those are counted in the conformer's population instead. Anything more than 10 kcal/mol above the lowest is left out. It runs in the background with its progress shown, and **Stop** ends it. A drug-sized molecule takes from a few seconds to about a minute.
   - **xTB Refine** (desktop app) re-optimizes the lowest conformers from the force field (5 to begin with) with GFN2-xTB, in the gas phase or an ALPB solvent, and ranks them again by xTB energy. It runs the **xtb** program installed on your computer: install it from conda-forge (`conda install -c conda-forge xtb`) or the xtb project's GitHub releases, then type `xtb` if it is on your PATH, or the full path to the program. xtb is free software (LGPL 3.0) from the Grimme group, and nothing leaves your computer.
   - **Run Again…** in the note runs Full Search or xTB Refine again with other settings.
@@ -92,9 +107,10 @@ Structures with R groups or labels that can't be read have no 3-D shape. Metals 
 
 ### Newman and sawhorse projections
 
+
 Right-click a single bond ▸ **Newman Projection…** (also **Chemistry ▸ Look Up ▸ Newman Projection…**), or pick the **Newman** tool (an eye with a dotted arrow coming out of it, beside the Perspective tools) and click a bond: the end you click nearer is in front. The window searches the structure's conformers (MMFF94s+), turns the bond to its other staggered rotamers too, and lists each picture down the bond, most stable first, with its torsion, energy and share at 25 °C. The window shows the Newman projection and the sawhorse side by side: click one to select it and click **Insert**, then click where it should go (a faint copy follows the pointer; **Esc** cancels), or drag either picture straight onto the canvas. **Tab** and **Shift+Tab** step through the conformers; the **Turn** dial turns the back atom (double-click it for 0°); **Reverse Direction** (⇄, on the sawhorse) looks from the other end; **Conformation ▸ As drawn** uses the shape your wedges and bold bonds draw instead. With the xtb program installed, the desktop app can rank the conformers with GFN2-xTB.
 
-Projections are drawn the way textbooks and IUPAC show them: front bonds meet at the center of the circle and back bonds start at its edge, 120° apart and exactly staggered (**Idealized Angles**; clear it for the conformer's true angles). Each label is written at the end of its own bond, with the bond aimed at the atom it joins (the C of CH₃, written H₃C on the left). An eclipsed back bond is drawn slightly to one side so it shows. Where labels would touch, one above or below its bond is written the other way round, an eclipsed pair is fanned further apart, a bond is drawn a little longer, and with **Auto-Scale Text** the text is made smaller, down to 70%. The **Text** row sets the font, size, bold and italic; left empty, the size is 2 points smaller than the drawing's caption text.
+Projections are drawn the way textbooks and IUPAC show them: front bonds meet at the center of the circle and back bonds start at its edge, 120° apart and exactly staggered (**Idealized Angles**; clear it for the conformer's true angles). Each label is written at the end of its own bond, with the bond aimed at the atom it joins (the C of CH₃, written H₃C on the left). An eclipsed back bond is drawn slightly to one side so it shows. Where labels would touch, one above or below its bond is written the other way around, an eclipsed pair is fanned further apart, a bond is drawn a little longer, and with **Auto-Scale Text** the text is made smaller, down to 70%. The **Text** row sets the font, size, bold and italic; left empty, the size is 2 points smaller than the drawing's caption text.
 
 A sawhorse is an ordinary structure, so its labels can be edited like any atom label. With **Wedges** on, each carbon has one wedge and one hashed wedge showing which groups point toward and away from you, chosen so the drawing reads as the same stereoisomer as your structure. **R/S Labels** writes R or S beside each stereocenter; drag a label to move it.
 
@@ -108,9 +124,11 @@ The window's **Energy Chart** tab (or right-click a single bond ▸ **Torsional 
 
 ### PubChem
 
+
 **Chemistry ▸ Look Up ▸ Look Up on PubChem** (also in the Analysis panel and the right-click menu) sends the selected structure to PubChem and shows its names, CAS number, a link to its PubChem page, GHS hazards, and measured melting point, boiling point and density where known. See [The Analysis panel](Canvas-Analysis-Panel#the-analysis-panel).
 
 ### CAS RNs
+
 
 CAS Registry Numbers are arbitrary numbers given out by CAS, so they can't be calculated from a structure; Chemweave looks them up, both ways.
 
@@ -120,6 +138,7 @@ CAS Registry Numbers are arbitrary numbers given out by CAS, so they can't be ca
 Where the numbers come from, in order: your Compound Library, numbers found before (kept on your computer, so they work offline), then PubChem. A CAS RN PubChem doesn't know is tried on NCI CACTUS, the US National Cancer Institute's free resolver, which sometimes leaves out stereochemistry. Only the number typed, or the structure as SMILES, is sent; **Settings ▸ Online** turns these lookups off. No list of CAS RNs comes with Chemweave (CAS asks for a license to publish them), so a number that isn't in your library needs the internet the first time. Always check that the structure found is the compound you meant: PubChem sometimes files a salt, a mixture or a related compound under the same number, and says so when it does.
 
 ### Knowledge Base
+
 
 **Chemistry ▸ Look Up ▸ Knowledge Base…** (in every mode) opens reference tables to look things up while you work. The search box searches every table at once, and the list on the left shows how many rows of each table match (Solvents and Miscibility, short tables you read whole, have no search box and always show every row):
 
@@ -140,6 +159,7 @@ Built in:
 - **Acids and Bases**: concentrated acids and ammonia (% by weight, approximate molarity, mL that make 1 L of a 1 M solution, specific gravity), and the pH of 0.1 M solutions of common acids, bases and salts.
 - **Physical Constants**: molar mass, melting and boiling points, density, flash point and vapor pressure, each with its source.
 - **pKa in Water**: measured values as the Hazardous Substances Data Bank records them.
+- **Key pKa Values**: about 120 values an organic chemist reaches for most, one compound for each common functional group, acid and base, in water and in DMSO side by side and grouped by the kind of acid. Each structure shows the hydrogen that comes off (bases are drawn as their conjugate acids), and every value names its paper. For more compounds, use the next table.
 - **pKa Values**: over 2,000 values from two compilations hosted by the ACS Division of Organic Chemistry: equilibrium acidities in DMSO, most measured by F. G. Bordwell's group (H. J. Reich's table), and values in water and water mixtures from the literature to 1960 (R. Williams' compilation), the most acidic first. Each compound is drawn in the first column, and the **Original source** column names the paper or book each value comes from, as the compilation cites it; the links at the end of a row open it (where it has a DOI) and the compound's PubChem page. Values a compilation lists without a source are left out. Filter by **Solvent** (DMSO, water, or a water mixture such as 50% ethanol), by **Acidic H** (the hydrogen that comes off: C–H for a carbon acid, the N–H of a protonated amine or heterocycle, O–H, S–H…) (typing a kind of compound in the search box, such as carboxylic acids or ammonium salts, finds those too). Each drawing shows the hydrogen the value belongs to in red, on its own bond; for a base (an amine, pyridine) the drawing is its protonated form, N⁺–H, since the value is the conjugate acid's. Substituted compounds are folded under their parent series (**Benzoic acids in water**, **Pyridines in water**, **Fluorenes in DMSO**…): each heading shows the parent's drawing, how many compounds it holds and their pKa range, and sits where its most acidic member falls in the list. Click a heading to open it (**Expand All** and **Collapse All** open or fold them all); a search opens every series with a match. Compounds in no series stand on their own. Several values in one row are the compound's successive pKa values, lowest first. ~ marks an approximate value. **Notes** gives conditions worth knowing: a temperature other than 25 °C, **Thermodynamic** (corrected to zero ionic strength), **Conjugate acid** (the value belongs to the protonated compound), and how the compilation printed a name or value where the table writes it differently. Compare values in the same solvent: for neutral acids, DMSO values run well above water's (acetic acid is 12.6 in DMSO and 4.76 in water). Search by name, or type a SMILES to find the compound and every compound containing it (all the phenols with `Oc1ccccc1`).
 - **Hammett Constants**: σm, σp, σp⁺, σp⁻ and the field (F) and resonance (R) parameters of every substituent in Hansch, Leo and Taft (Chem. Rev. 1991): the 530 groups of Table I (whose row numbers are shown) and the σp⁺ and σp⁻ of Table V, the most used groups first. Each group is drawn in the first column, with a wavy line where it joins the ring. The **Original source** column names the paper each value was first reported in, as Tables I and V cite it (F and R were calculated by Hansch, Leo and Taft from σm and σp). Values in brackets are ones the paper marks as less certain. Filter by **Attached through**, the atom that bonds the group to the ring (carbon for CF3, oxygen for OMe; its **i** explains it), or search by group (NO2, OMe), name, or the SMILES of the substituted benzene. Here **Draw…** starts from an attachment point (the wavy line): draw the group out from it as the Structure column shows them, and **Search** finds that group, then every group containing it. In a sheet, `HAMMETT()` gives the same values, "sp+" and "sp-" included.
 - **Abbreviations**: typing one (THF, DCM) in the search box also finds the rows that spell it out. **Import Table…** adds a table of your own: paste it, or pick a CSV or tab-separated file whose first line names the columns. Columns named 1H, 13C, shift or ppm are searched as shifts, and a column called Solvent, Nucleus, Kind, Type, Class or Group gets a filter list. Use this for the trace-impurity tables from your own copy of a paper. Imported tables are kept on this computer only; **Remove Table…** deletes one.

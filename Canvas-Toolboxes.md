@@ -1,13 +1,4 @@
-← [Pictures, hand drawings and references](Canvas-Pictures-and-References) · [Canvas](Canvas)
-
-## The Canvas ribbon
-
-Above the drawing, a compact ribbon holds the chemistry commands that have no toolbox of their own. Its tabs are **Home** (Format Favorites, Schemes, Diagrams, Mechanism, Insert and Look Up), **Insert**, **Chemistry**, **Arrange** and **View**. The bigger commands (Smart Scheme, Energy Diagram, Animate) carry their names; the rest show their names when you rest the mouse on them. The arrow at the right end of the tabs folds the ribbon away to just its tabs.
-
-- **Arrows**: the **Chemistry** tab's **Arrows** group cleans up, reverses, reshapes (single curve, S-shape, U-turn, loop), bends and smooths the selected arrows, and attaches them to or detaches them from a structure. Right-click an arrow for the same commands. The tabs stay as they are whatever you select.
-- **Warnings**, at the far right of the tabs, counts the problems found in the drawing. Click it to see the list. Warnings and Analysis live only here in the Canvas, so the side panel keeps to Style.
-- **Analysis**, at the right end of the buttons, shows the formula and molecular weight of what is selected (or the whole drawing) on one line. Click it to see everything the Analysis panel has, and **Pop Out** to put that in a window of its own, which you can move anywhere or pin at the right.
-- **Settings ▸ Toolboxes and Ribbon** offers the **Simplified** ribbon (one row of buttons) instead of the **Classic** two rows. The Canvas ribbon has no group names (rest the mouse on a button for its name); the other modes' ribbons name each group under it.
+← [Pictures, hand drawings and references](Canvas-Pictures-and-References) · [Canvas](Canvas) · [Presentation](Presentation) →
 
 ## Toolboxes
 
@@ -32,6 +23,8 @@ Five more toolboxes stay hidden until you open them, and come out on their own w
 
 ### Customize Toolboxes
 
+![Toolboxes moved to new places around the drawing, with Reading Mode in its Slate colors](https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/customize.png)
+
 **View ▸ Toolboxes ▸ Customize Toolboxes…** (or right-click a toolbox ▸ **Customize This Toolbox…**) changes what is in any toolbox, much as you rearrange apps on a phone's home screen. On the left is every drawing tool, fly-out palette and menu command, each with its icon, with a search box. On the right, pick a toolbox from the list: it shows cell by cell, laid out just as it is on screen, its icons jiggling while you work on them.
 
 - **Grid size**: each toolbox is a grid of so many columns by so many rows. Type the numbers next to **Grid**, or pick one of the **Presets** (a tall strip of two columns, a square, a wide strip, one row and so on). A bigger grid keeps every button where it is; a smaller one asks first if it would leave no room for some, and names them.
@@ -49,7 +42,7 @@ Five more toolboxes stay hidden until you open them, and come out on their own w
 
 The Templates, Colors and side panel toolboxes are laid out by the app; they can be renamed, hidden, moved in the list and (except the side panel) deleted.
 
-To move a toolbox, unlock it first: click the padlock on its title bar (or right-click the toolbox and choose **Unlock**). Each toolbox locks on its own, and its padlock stays in view when locked: down the left end of a toolbox docked at the top or bottom, or in the slim row over one docked at a side. The padlock in the top bar (or **View ▸ Toolboxes ▸ Lock Toolboxes**) locks or unlocks them all at once. Then drag a toolbox by its title to the left, right, top or bottom edge of the drawing to dock it there, or anywhere else to float it. Right-click a toolbox's title for **Dock Left**, **Dock Right**, **Dock at the Top**, **Dock at the Bottom**, **Float** and more. The side panel (Style, and in the other modes Warnings and Analysis) is a toolbox too: it starts docked at the right, and moves, floats and locks like the others. Its arrow (or **View ▸ Collapse Side Panel**) folds it to a strip, separately in each mode. The app remembers where you left them.
+To move a toolbox, unlock it first: click the padlock on its title bar (or right-click the toolbox and choose **Unlock**). Each toolbox locks on its own, and its padlock stays in view when locked: down the left end of a toolbox docked at the top or bottom, or in the slim row over one docked at a side. The padlock in the top bar (or **View ▸ Toolboxes ▸ Lock Toolboxes**) locks or unlocks them all at once. Then drag a toolbox by its title to the left, right, top or bottom edge of the drawing to dock it there, or anywhere else to float it. Right-click a toolbox's title for **Dock Left**, **Dock Right**, **Dock at the Top**, **Dock at the Bottom**, **Float** and more. The side panel (Style, and in the other modes Warnings and Analysis) is a toolbox too: it starts floating at the top right of the drawing, and moves, docks and locks like the others. Its arrow (or **View ▸ Side Panel**) folds it to a strip, separately in each mode. The app remembers where you left them.
 
 ## The right-click menu
 
@@ -60,12 +53,8 @@ Right-click the drawing for a menu of what fits what you clicked. The names and 
 
 Right-drag still scrolls the drawing; the menu only opens when the mouse doesn't move.
 
----
 
-Next: [Getting started](Getting-Started) · [Keyboard and mouse](Keyboard-and-Mouse) · [Presentation](Presentation) · [Document](Document) · [Spreadsheet](Spreadsheet) · [Design](Design) · [Files and sharing](Files-and-Sharing) · [Feedback](Feedback)
-
-
-← [Pictures, hand drawings and references](Canvas-Pictures-and-References) · [Canvas](Canvas)
+← [Pictures, hand drawings and references](Canvas-Pictures-and-References) · [Canvas](Canvas) · [Presentation](Presentation) →
 
 ---
 

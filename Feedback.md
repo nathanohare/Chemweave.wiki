@@ -51,7 +51,7 @@ You can also go to <https://github.com/nathanohare/Chemweave/issues> and click *
 - **What you expected**, not only what happened. "The arrow head should stop at the bond" tells us more than "the arrow looks wrong".
 - **For drawings, a picture.** **Attach a picture of the current page** covers most cases. For anything else, take a screenshot (Win+Shift+S on Windows, Cmd+Shift+4 on a Mac) and add it with **Attach File…**.
 
-Next: [Getting started](Getting-Started) · [Canvas](Canvas) · [Keyboard and mouse](Keyboard-and-Mouse) · [Presentation](Presentation) · [Document](Document) · [Spreadsheet](Spreadsheet) · [Design](Design) · [Files and sharing](Files-and-Sharing)
+← [Troubleshooting](Troubleshooting) · [For developers](For-Developers) →
 
 ---
 

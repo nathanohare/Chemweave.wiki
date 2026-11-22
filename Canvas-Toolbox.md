@@ -1,6 +1,9 @@
-← [Canvas](Canvas) · [Canvas](Canvas) · [Text and captions](Canvas-Text-and-Captions) →
+← [Ribbon](Canvas-Ribbon) · [Canvas](Canvas) · [Text and captions](Canvas-Text-and-Captions) →
 
-**On this page:** [Select and eraser](#select-and-eraser) · [Bonds and chains](#bonds-and-chains) · [Rings](#rings) · [Templates](#templates) · [Text, periodic table and fragmentation](#text-periodic-table-and-fragmentation) · [Arrows, mechanism symbols, shapes and brackets](#arrows-mechanism-symbols-shapes-and-brackets)
+**On this page**
+
+- [The toolbox](#the-toolbox): [Select and eraser](#select-and-eraser) · [Bonds and chains](#bonds-and-chains) · [Rings](#rings) · [Templates](#templates) · [Text, periodic table and fragmentation](#text-periodic-table-and-fragmentation) · [Arrows, mechanism symbols, shapes and brackets](#arrows-mechanism-symbols-shapes-and-brackets)
+- [Keyboard shortcuts on atoms and bonds](#keyboard-shortcuts-on-atoms-and-bonds)
 
 ## The toolbox
 
@@ -14,15 +17,16 @@ The drawing tools run down the left side, in groups. A button with a small arrow
 
 ### Bonds and chains
 
+
 Single, double and triple bonds (a quadruple bond is off the toolbox: find it with Search); wedge, hashed wedge, hashed, bold, dashed and wavy bonds; a partial bond; a dative bond; a hapto (η) bond; and the chain tool.
 
-- Click empty space or an atom to draw a bond; drag to aim it. New bonds point in 15° steps and are a standard length. Hold Alt while drawing to draw at any angle, or turn off **Chemistry ▸ Fixed Bond Lengths** (Ctrl+L) and **Fixed Angles** (Ctrl+E).
+- Click empty space or an atom to draw a bond; drag to aim it. New bonds point in 15° steps and are a standard length. Hold Alt while drawing to draw at any angle, or turn off **Chemistry ▸ Drawing Aids ▸ Fixed Bond Lengths** (Ctrl+L) and **Fixed Angles** (Ctrl+E).
 - Bonds, rings and chains added to a structure match that structure's own bond length, line widths and colors, so a structure pasted from ChemDraw or drawn in another style stays consistent as you add to it. To always use the document's drawing settings instead, turn off **Settings ▸ General ▸ New bonds match the structure they're added to**.
 - Alkyne, nitrile and allene carbons are drawn linear, as the IUPAC recommendations for structure diagrams (2008) ask: a triple bond drawn off a chain end, a bond drawn on from an alkyne carbon, and an allene's second double bond all carry straight on (a drag within about 35° of straight snaps to it). When you make an existing bond triple (or give a carbon a second double bond), the smaller side swings around so the sp carbon's two bonds line up; rings are left as they are. To leave atoms where they are, turn off **Settings ▸ General ▸ Straighten alkynes and allenes when a bond becomes triple**.
 - Click an existing bond with the single bond tool to step it through single, double and triple. Click a double bond again with the double bond tool to move its second line. Click a wedge or dative bond again to reverse it.
 - Draw a dative bond from the donor atom to the acceptor (H3N→BF3). Neither atom loses a hydrogen for it.
 - **Partial bond**: a bond forming or breaking in a transition state, drawn dashed (press `P` over any bond to make it one). Like a dative bond it leaves both atoms' hydrogens as they were, it gets no valence warning, and the formula and SMILES leave it out. It saves to CDXML as a half bond (Order 0.5). **Chemistry ▸ Reactions and Schemes ▸ Transition State Brackets ‡** then puts square brackets around the selected transition state with ‡ at the upper right.
-- **Hapto (η) bond**: drag from a metal into a ring, or onto a C=C, to bond the metal to its middle (η⁵-Cp, η⁶-arene, η³-allyl, η²-alkene; the η number is how many atoms it holds). Drag the other way, from the ring to empty space, for a new metal M. Click inside a ring or on a bond for a new metal there. The bond stays in the middle when you move or reshape the ring. Click a hapto bond to draw it as a line to each atom instead (some draw ferrocene that way). An η⁵ or η⁶ ring is drawn delocalized, with a circle inside, and an η³-allyl or η⁴-diene (butadiene, a cyclohexadiene) with one arc along its atoms; **Chemistry ▸ Structure ▸ Kekulé Form for η Ligand** draws one with its double bonds again (the choice is saved in CDXML), and **Edit ▸ Settings ▸ Drawing** turns the delocalized look off everywhere. Only the style changes: the bonds stay as drawn, so SMILES, formula and files are the same either way. In ChemDraw the bond opens as a multicenter attachment.
+- **Hapto (η) bond**: drag from a metal into a ring, or onto a C=C, to bond the metal to its middle (η⁵-Cp, η⁶-arene, η³-allyl, η²-alkene; the η number is how many atoms it holds). Drag the other way, from the ring to empty space, for a new metal M. Click inside a ring or on a bond for a new metal there. The bond stays in the middle when you move or reshape the ring. Click a hapto bond to draw it as a line to each atom instead (some draw ferrocene that way). An η⁵ or η⁶ ring is drawn delocalized, with a circle inside, and an η³-allyl or η⁴-diene (butadiene, a cyclohexadiene) with one arc along its atoms; **Kekulé Form for η Ligand** on the right-click menu (on the η bond, or under **Structure**) draws one with its double bonds again (the choice is saved in CDXML), and **Edit ▸ Settings ▸ Drawing** turns the delocalized look off everywhere. Only the style changes: the bonds stay as drawn, so SMILES, formula and files are the same either way. In ChemDraw the bond opens as a multicenter attachment.
 - **Chain**: drag from empty space or an atom; a number shows how many bonds you have. Or click and type how many atoms you want. Alt+click draws the same number again.
 
 ### Rings
@@ -34,6 +38,7 @@ Cyclopropane to cyclooctane, benzene and cyclopentadiene.
 
 #### Flat, chair, flipped chair and boat
 
+
 A cyclohexane (or any six-membered ring of single bonds, such as a tetrahydropyran) can be drawn four ways, and it stays the same molecule in each: every group keeps its face of the ring, so its stereochemistry never changes, and the SMILES, the formula and the R/S labels stay the same.
 
 - Select the ring (or its whole structure) with the pointer over the drawing and press **Tab**: flat, then chair, then the flipped chair, then boat, then flat again. A wedge on the flat ring becomes an axial or equatorial bond on the same face of the chair.
@@ -41,14 +46,14 @@ A cyclohexane (or any six-membered ring of single bonds, such as a tetrahydropyr
 - **Shift+Tab** flips the chair: axial and equatorial swap.
 - **\\** goes straight between the flat drawing and the chair, from any shape, keeping the stereochemistry.
 - The same commands are on the right-click menu under **Ring Shape**.
-- A structure selected with Tab (Edit ▸ Select Next Structure) isn't changed: Tab goes on to the next one.
+- A structure selected with Tab (Select Next Structure) isn't changed: Tab goes on to the next one.
 - A ring fused or bridged to another keeps its shape.
 
 A chair or boat drawn without wedges still has its stereochemistry read from its shape, so it keeps it when saved and opened again.
 
 ### Templates
 
-Ready-made structures in palettes on the tool bar, plus **My templates**:
+Ready-made structures in palettes on the toolbox, plus **My templates**:
 
 - **Ring systems**, **Heterocycles**, **Amino acids** and **Sugars**: Haworth projections of both anomers of glucose, galactose, mannose, GlcNAc and GalNAc, plus glucuronic acid, xylose, L-fucose, L-rhamnose, ribose, 2-deoxyribose, L-arabinose and fructose, and the pyranoses as ⁴C₁ chairs. Each Haworth is checked, stereocenter by stereocenter, against its name.
 - **Nucleic acids**: the bases (A, G, C, T, U, joined by a new bond from N9 or N1 when you click a sugar's C1′), the eight ribo- and deoxyribonucleosides, their 5′-monophosphates, ADP and ATP, drawn on Haworth rings.
@@ -83,27 +88,31 @@ This is enough to build decalins, hydrindanes, steroids (5α and 5β), triterpen
 
 #### Metal complexes
 
+
 Metals know they are metals: a metal gets no hydrogens and no valence warning however many ligands it holds, and a phosphine, amine, pyridine, bridging chloride or carbonyl on a metal keeps the hydrogens and charges it had (PPh₃ stays P, not PH; M–C≡O needs no charges). Ligand labels work too: type PPh3, dppe, BINAP, XPhos, bpy, IMes, Cp*, COD, acac, THF and so on as labels on a metal. The formula and masses in the Analysis panel count them all, ferrocene included.
 
 - Right-click a metal: **Add Ligand** puts a ligand from the list on it, or opens the Ligand Library for the rest.
 - **Chemistry ▸ Metals ▸ Ligand Library…** (or the first button on the **Ligands** palette): 291 ligands in 17 families, among them monophosphines, Buchwald biaryl phosphines, bis- and chiral bisphosphines (DuPhos, Josiphos, SEGPHOS), phosphoramidites, NHCs and CAACs, pyridines and bipyridines, amines and aza-macrocycles, BOX and PyBOX, salens, porphyrins, pincers, β-diketonates and carboxylates, solvents and crown ethers, and π-ligands. Search by abbreviation (dppf), part of a name (bipyridine), PubChem number, or how it bonds (LX, L2X2), or pick a family on the left. Each ligand is drawn on a metal M the usual way around (the metal on the left of a chelate's donors, macrocycles around it), with groups such as PPh2, PCy2 and P(t-Bu)2 kept as labels. The panel on the right gives its names, how it bonds (L₂, LX, η⁵…), its PubChem record and the SMILES its abbreviation stands for (click it to copy). **Use Template** (or double-click, or Enter) picks its drawing as the tool: click a metal to put it on. The window stays open beside the drawing until you close it.
 - Every abbreviation in the Ligand Library also works typed as a label (dppf, dtbbpy, IPr*, Cp′, 18-crown-6, PhPyBOX), inside a longer label too (Pd(dppf)Cl2). Rest the mouse on one to see its drawing on a metal with its name, and **Expand Label** draws it out from that drawing. The electron count knows how each one bonds (Ni(dtbbpy)Cl₂ is Ni(II), 16 electrons; Co(salen) is Co(II), 15).
 - **Chemistry ▸ Metals ▸ Add Hapto Bond (η)**: select a metal and the ring or π-bond atoms; their bonds become one hapto bond to the middle. **Split Hapto Bond** goes back to a bond to each atom.
-- **Chemistry ▸ Expand Label**: draws a label out as atoms. A ligand on a metal comes from its template (dppe gives both P atoms bonded to the metal); a ligand's name on its own, as a label or a text box (BINAP, dppf, salen), gives the free ligand drawn the usual way around, BINAP with its two PPh2 groups side by side on the left. Groups such as PPh2 stay labels. Other abbreviations (OMe, Boc, CO₂Et) are laid out along the bond they hung from.
-- **Chemistry ▸ Expand Label Fully** (also on the right-click menu): the same, drawn out down to every atom. A library ligand uses its own drawing in full, the same way around as its usual one (BINAP with all four phenyls); any labels still left (dppf's PPh2, a PPh2 you typed in a chain) are drawn out where they are, each group turned into the room around its atom. It is one step to undo. In a crowded complex the phenyls can land on the metal's other ligands: move those after.
+- **Chemistry ▸ Labels and Numbers ▸ Expand Label**: draws a label out as atoms. A ligand on a metal comes from its template (dppe gives both P atoms bonded to the metal); a ligand's name on its own, as a label or a text box (BINAP, dppf, salen), gives the free ligand drawn the usual way around, BINAP with its two PPh2 groups side by side on the left. Groups such as PPh2 stay labels. Other abbreviations (OMe, Boc, CO₂Et) are laid out along the bond they hung from.
+- **Chemistry ▸ Labels and Numbers ▸ Expand Label Fully** (also on the right-click menu): the same, drawn out down to every atom. A library ligand uses its own drawing in full, the same way around as its usual one (BINAP with all four phenyls); any labels still left (dppf's PPh2, a PPh2 you typed in a chain) are drawn out where they are, each group turned into the room around its atom. It is one step to undo. In a crowded complex the phenyls can land on the metal's other ligands: move those after.
 
-**Insert ▸ Structure from Sequence…** draws a peptide in full from its sequence: one-letter codes (GLYPHS; small letters are D-amino acids, which can be turned off), or three-letter codes (Boc-Ala-D-Phe-Gly-OMe). Spaces, numbers and a FASTA header line are skipped. Pick the N-terminus (H, Ac, Boc, Fmoc, Cbz, Bz) and C-terminus (acid, amide, OMe, OEt, OtBu, OBn), or write them into a three-letter sequence. The backbone is a zig-zag with the side chains in turn up and down; the chain bends at each proline, whose ring is fused to the backbone.
+**Insert ▸ Structure from Sequence…** draws a peptide in full from its sequence: one-letter codes (GLYPHS; lowercase letters are D-amino acids, which can be turned off), or three-letter codes (Boc-Ala-D-Phe-Gly-OMe). Spaces, numbers and a FASTA header line are skipped. Pick the N-terminus (H, Ac, Boc, Fmoc, Cbz, Bz) and C-terminus (acid, amide, OMe, OEt, OtBu, OBn), or write them into a three-letter sequence. The backbone is a zig-zag with the side chains in turn up and down; the chain bends at each proline, whose ring is fused to the backbone.
 
 To make a custom template, select a structure and click the first button on the **My templates** palette, or use **Chemistry ▸ Abbreviations and Templates ▸ Save as Template…**. Give it a name and it appears in the palette. **Chemistry ▸ Abbreviations and Templates ▸ Delete Template…** removes one.
 
 ### Text, periodic table and fragmentation
 
 - **Text**: click an atom to type a label, or empty space for a caption. See [Text and captions](Canvas-Text-and-Captions#text-and-captions).
-- **Periodic table**: pick an element, then click atoms to change them, or empty space to add a lone atom. Atoms already selected change at once. You can type a symbol in its box and press Enter. Open it from **Chemistry ▸ Look Up ▸ Periodic Table…** or Search (it is no longer a toolbox button).
+- **Periodic table**: pick an element, then click atoms to change them, or empty space to add a lone atom. Atoms already selected change at once. You can type a symbol in its box and press Enter. Open it from **Chemistry ▸ Look Up ▸ Periodic Table…** or Search.
 - **Mass fragmentation**: see [Mass fragmentation](Canvas-Analysis-Panel#mass-fragmentation).
 - **Perspective** and **3-D Perspective** (one button, two tools): see [Rotating a structure in perspective](Canvas-Moving-and-Rotating#rotating-a-structure-in-perspective).
 
 ### Arrows, mechanism symbols, shapes and brackets
+
+
+![A Diels–Alder reaction drawn with curved arrows: from each C=C of butadiene and acrolein to where a new bond forms, then the acrolein dragged away and back while the arrows follow it](https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/mechanism.gif)
 
 - **Arrow types:** every arrow is one of three kinds, and the Arrows palette is laid out under those headings.
   - **Reaction**: reaction, dashed, hollow-headed, equilibrium, crossed-out and hashed-out arrows. Chemweave works out each one's starting materials, products and conditions, and plain reaction arrows show the dashed text guides for typing reagents.
@@ -124,11 +133,11 @@ To make a custom template, select a structure and click the first button on the 
 - **Homolysis**: select one or more bonds and choose **Chemistry ▸ Mechanism Arrows ▸ Homolysis Arrows** (or right-click the bond) for the two fishhooks that split each bond, one to each atom, on the open side.
 - **Moving an arrow's end:** drag the end of a curved arrow onto a lone pair, atom or bond and it snaps there, keeping the side it bends to. Hold Alt to put the end anywhere.
 - **Clean Up Arrow** (**Chemistry ▸ Mechanism Arrows ▸ Clean Up Arrow**, or right-click a curved arrow): redraws the selected curved arrows from the lone pair, bond or atom their tail is on to what their head points at, starting and ending at a sensible angle and clear of the structure. S-shaped arrows stay S-shaped. Undo restores them. It has no key to start with; give it one in **Edit ▸ Keyboard Shortcuts…**. Right-click a curved arrow for the **Mechanism Arrow** menu with all of these.
-- **Draw Next Intermediate** (**Chemistry ▸ Mechanism Arrows ▸ Draw Next Intermediate**, or right-click a curved arrow): draws what the curved arrows make, after a reaction arrow, as one undo step. A full head moves a pair of electrons and a fishhook one: from a lone pair (or negative charge or radical) or a bond, to an atom (a new bond to it, or a lone pair on it when the arrow starts on one of its bonds), a bond (made double) or the gap where a new bond forms. An arrow from a double bond moves only its π pair, so the σ bond stays and the bond becomes single. Bonds are made and broken, charges and radicals move, hydrogens stay as they were, and lone pairs, radical dots and circled charges are drawn as the starting structure showed them, counted electron by electron: an atom that gives one electron of a pair (a fishhook) has one pair fewer and a dot, and one electron onto a radical turns its dot into a pair. They go in the open space round the atom, clear of its bonds and of the H and charge of its label. A structure that gains a bond to another is brought alongside and cleaned up; one that comes away is moved off a little. With more than one step drawn, select an arrow or structure of the step you want.
+- **Draw Next Intermediate** (**Chemistry ▸ Mechanism Arrows ▸ Draw Next Intermediate**, or right-click a curved arrow): draws what the curved arrows make, after a reaction arrow, as one undo step. A full head moves a pair of electrons and a fishhook one: from a lone pair (or negative charge or radical) or a bond, to an atom (a new bond to it, or a lone pair on it when the arrow starts on one of its bonds), a bond (made double) or the gap where a new bond forms. An arrow from a double bond moves only its π pair, so the σ bond stays and the bond becomes single. Bonds are made and broken, charges and radicals move, hydrogens stay as they were, and lone pairs, radical dots and circled charges are drawn as the starting structure showed them, counted electron by electron: an atom that gives one electron of a pair (a fishhook) has one pair fewer and a dot, and one electron onto a radical turns its dot into a pair. They go in the open space around the atom, clear of its bonds and of the H and charge of its label. A structure that gains a bond to another is brought alongside and cleaned up; one that comes away is moved off a little. With more than one step drawn, select an arrow or structure of the step you want.
 - **Check Arrows** (same menu): checks that the arrows make sense before anything is drawn (Draw Next Intermediate does this too, and draws nothing while there is a problem). Each arrow must start at electrons that are there (an arrow from a carbon with no lone pair is caught, with a hint when it looks drawn the wrong way around), end on an atom, bond or new bond it can reach, and leave no atom past an octet (a five-bond carbon: a nucleophile added to C=O without the π bond moving onto O) and no bond with one electron (a fishhook needs a partner). Choose it again for the next problem; each is selected as it is shown. Aromatic rings drawn with a circle need alternating double bonds for arrows to be read.
 - Curved arrows find their own way: a new arrow keeps clear of atoms, labels, bonds and other arrows (where neither a single curve nor an S gets past, it takes a longer way around, through a point or two off to the side), and never puts its head on another arrow's head or under a label. When you move or change a structure so that an arrow stuck to it would run into something, the arrow finds a clear way around again. An arrow you have bent by hand (by its middle handle, which shows a bend pointer) keeps its bend; Clean Up Arrow lets it find its own way again. **Edit ▸ Settings** turns the re-routing off.
 - **Files:** S-shaped arrows are saved in .cdxml and .cdx as ChemDraw curves with arrowheads, so ChemDraw shows them. What an arrow is stuck to is saved too, for Chemweave; ChemDraw ignores it.
-- **Mechanism symbols**: lone pair, radical dot, circled plus and minus, δ+ and δ−, ‡ (click where it goes), and a single orbital lobe (see Orbitals below). Click an atom and the symbol goes in the most open space around it. To put a lone pair (or radical dot or circled charge) somewhere else, press on the atom and drag: the symbol goes around the atom after the pointer, and lands where you let go. Hold Alt (or Shift) while dragging to turn it in 15° steps, as when turning a structure. A radical dot makes the atom a radical (one H fewer); a circled charge sets the atom's charge.
+- **Mechanism symbols**: lone pair, radical dot, circled plus and minus, δ+ and δ−, ‡ (click where it goes), and a single orbital lobe (see [Orbitals](Canvas-Reactions-and-Schemes#orbitals)). Click an atom and the symbol goes in the most open space around it. To put a lone pair (or radical dot or circled charge) somewhere else, press on the atom and drag: the symbol goes aaround the atom after the pointer, and lands where you let go. Hold Alt (or Shift) while dragging to turn it in 15° steps, as when turning a structure. A radical dot makes the atom a radical (one H fewer); a circled charge sets the atom's charge.
 - **Moving a charge:** with the selection tool, drag the + or − beside an atom (a carbocation, tropylium's +, or the sign in a label) to wherever you want it. It becomes a sign of its own that stays with its atom, even in the middle of its ring, as ChemDraw's charges do.
 - **Charges by labels** sit raised after the label (N⁺). A bond that runs under the sign stops short of it, as in ChemDraw; if that would leave almost nothing of a short bond, the charge moves to a free spot around the label instead.
 - **Frames**: rectangles (plain, rounded, with a shadow, dashed), ovals, circles drawn from the center, a filled circle, and plain, dashed and bold lines. Drag to draw; Shift while drawing an oval makes a circle. Drag the corner squares to resize.
@@ -148,7 +157,7 @@ A key that grows something moves the highlight to the new atom, so you can keep 
 [Keyboard and mouse](Keyboard-and-Mouse) has the complete lists. **Edit ▸ Keyboard Shortcuts…** shows every key and lets you change any of them.
 
 
-← [Canvas](Canvas) · [Canvas](Canvas) · [Text and captions](Canvas-Text-and-Captions) →
+← [Ribbon](Canvas-Ribbon) · [Canvas](Canvas) · [Text and captions](Canvas-Text-and-Captions) →
 
 ---
 
