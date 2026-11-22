@@ -1,1 +1,30 @@
-Welcome to the Chemweave wiki!
+Chemweave is a free program for drawing chemical structures and putting them to work: in reaction schemes, presentations, spreadsheets, documents and graphics. These pages explain how to use it. They are written for chemists, not programmers.
+
+## Start here
+
+- **[Getting started](Getting-Started)**: install the program (Windows, macOS, Linux), find your way round the window, open your ChemDraw files, save.
+- **[Keyboard and mouse](Keyboard-and-Mouse)**: every hotkey, how to change them, what Shift, Ctrl and Alt do while you drag, and what each mouse pointer means.
+
+## The five modes
+
+| | Mode | What it is for | Saves as |
+|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/drawing.png" width="220" alt=""> | **[Canvas](Canvas)** (Chemistry) | Structures and reaction schemes, drawn with ChemDraw's tools and hotkeys, with formula, masses and stereo worked out as you draw | `.cdxml` (ChemDraw) |
+| <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/slides.png" width="220" alt=""> | **[Presentation](Presentation)** (Slideshow) | Talks and group meetings: layouts, templates, transitions, animations, presenter view | `.pptx` (PowerPoint) |
+| <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/sheet.png" width="220" alt=""> | **[Spreadsheet](Spreadsheet)** (Tables, Charts, and Dashboards) | Tables of compounds: structures in cells, formula and mass columns, charts, isotope patterns, dashboards | `.xlsx` (Excel) |
+| <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/document.png" width="220" alt=""> | **[Document](Document)** (Text document) | Reports, theses and experimentals: styles, structures in the text, captions, references, tracked changes, equations | `.docx` (Word) |
+| <img src="https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/design.png" width="220" alt=""> | **[Design](Design)** (Posters, Graphical abstracts, Figures) | TOC graphics, graphical abstracts, posters and flowcharts, with a shape library that includes lab glassware, and about 7,000 icons with lab and hazard signs | `.pptx` (one page) |
+
+Structures stay editable in every kind of file: double-click one on a slide, in a cell or in a document to change it with the drawing tools.
+
+## Everything else
+
+- **[Your libraries and Find Structure in Files](Libraries)**: the reference library (collections, tags, PDFs, PubMed, Zotero sync) and the compound library shared by every file, kept on this computer or in a shared folder, and searching a folder of files for a structure.
+- **[Files and sharing](Files-and-Sharing)**: every file type it opens and saves, copying to and from ChemDraw, Word and PowerPoint, Split View, workspaces, AutoSave, recovery after a crash, Version History, shared folders, printing and fonts.
+- **[Troubleshooting](Troubleshooting)**: the program won't install or start, a damaged settings file, work that seems lost, where settings and recovery copies are kept.
+- **[Feedback, problems and ideas](Feedback)**: how to send a feature request or report a problem from inside the program (**Help ▸ Send Feedback…**).
+- **[For developers](For-Developers)**: running it from the source code, how releases are made, and where things are in the code.
+
+---
+
+<sub>This page is made from [docs/README.md](https://github.com/nathanohare/Chemweave/blob/main/docs/README.md) in the repository. To change it, edit that file: the wiki is rebuilt from it after each update, which replaces edits made here.</sub>
