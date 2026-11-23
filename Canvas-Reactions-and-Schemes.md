@@ -71,9 +71,9 @@ The pane lists each loop under its own heading, with the text in its middle, **+
 
 In a cycle, the main arrows run along one smooth loop through every species: drag a species and the arrows on either side reshape so each one leaves it along the same line the one before came in, and the step names and small in and out arrows go with them. **Clean Up** at the bottom of a cycle's pane (also **Clean Up Cycle** on the right-click **Scheme** menu and in the Smart Schemes toolbox) moves the species onto one ellipse that fits where they are, with the arrows along it.
 
-#### The Smart Scheme pane
+#### The Smart Scheme Species Table
 
-The pane is compact: the layouts are the small pictures in its title row. Its pin button docks it as a toolbox at the right (or drag its title to any edge of the drawing, or anywhere to leave it floating as a toolbox), where it stays and lists whichever Smart Scheme is selected; the pin again restores it beside the scheme, and so does hiding its toolbox (View ▸ Toolboxes ▸ Toolbox: Smart Schemes).
+The Smart Scheme Species Table appears by itself beside a Smart Scheme when you select it, so it has no entry under View ▸ Toolboxes. It is compact: the layouts are the small pictures in its title row. Its pin button docks it as a toolbox at the right (or drag its title to any edge of the drawing, or anywhere to leave it floating as a toolbox), where it stays and lists whichever Smart Scheme is selected; the pin again puts it back beside the scheme, and so does closing its toolbox.
 
 The pane's rows show the text as it looks on the page, subscripts and superscripts included; the bar above them works on the row you are typing in: **X₂** subscript (Ctrl+=), **X²** superscript (Ctrl+Shift+=), **Chem** for chemical interpretation (numbers in formulas drop as you type; turn it off to keep the text exactly as typed), **‡ ′ ° •**, **Ω** for Greek letters, arrows and other symbols, and the gear for **Scheme Format**: this scheme's own font, the size of its species typed as text and of its conditions, its arrows (line width, head, head length, shortest arrow) and its spacing (arrow to species, arrow to text). Changes show at once and can be undone; a box left empty follows the drawing style (its value shows grayed in it), and **Use Drawing Style** clears them all. Species and conditions added later take the same look, and the style is kept in the file.
 
@@ -106,7 +106,7 @@ On a transition state the bonds being made and broken are dashed, and **Bond dis
 ### TLC plates and gels
 
 
-**Insert ▸ Lab Figures ▸ TLC Plate…** and **Gel…** draw a TLC plate or a gel from a table you fill in.
+**Insert ▸ Lab Figures ▸ TLC Plate…** and **Gel…** draw a TLC plate or a gel from a table you fill in. The lane names and the eluent (a gel's caption) show as they will be drawn, with formulas subscripted as you type; the bar above the table makes the text you are typing bold, italic, underlined, subscript or superscript, as in the Energy Diagram window.
 
 A TLC plate has a row for each spot under its lane's name: type its **Rf**, and pick how it looks from its **Description** menu (intensity faint, normal or strong; size small, normal or large; a spot or a streak; and the stain's color or another). **+ Spot** adds a spot to a lane. A TLC plate takes its colors from the stain you pick (a notebook sketch with circled spots, UV 254 nm, KMnO₄, p-anisaldehyde, CAM, PMA, vanillin, ninhydrin or iodine), and can show the Rf values, the start and solvent-front lines, the lane names and the eluent; **+ Co-spot lane** adds a lane with the spots of the two lanes before it. Drag a spot up or down its lane to change its Rf: it stays in its lane, between the start line (Rf 0) and the solvent front (Rf 1), and the Rf written beside it follows. Check **Lock spots** (in the window or the details panel) so spots can't be dragged; a drag on a locked plate's spot moves the whole plate.
 

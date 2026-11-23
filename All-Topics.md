@@ -407,7 +407,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Small window](Getting-Started#a-small-window) <sub>Getting started › A tour of the window</sub>
 - [Smart guides](Design#smart-guides) <sub>Design</sub>
 - [Smart Scheme](Canvas-Reactions-and-Schemes#smart-scheme) <sub>Canvas: Reactions and schemes</sub>
-- [Smart Scheme pane](Canvas-Reactions-and-Schemes#the-smart-scheme-pane) <sub>Canvas: Reactions and schemes</sub>
+- [Smart Scheme Species Table](Canvas-Reactions-and-Schemes#the-smart-scheme-species-table) <sub>Canvas: Reactions and schemes</sub>
 - [SMILES](Files-and-Sharing#copy-and-paste) <sub>Files and sharing</sub>
 - [Solvent miscibility](Canvas-Chemistry-Menu#knowledge-base) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [Solvent properties](Canvas-Chemistry-Menu#knowledge-base) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
