@@ -99,6 +99,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Copy as SVG](Files-and-Sharing#copy-and-paste) <sub>Files and sharing</sub>
 - [Copying from ChemDraw](Getting-Started#copying-from-chemdraw) <sub>Getting started › Opening your first ChemDraw file</sub>
 - [Copying slides between decks](Presentation#copying-slides-between-decks) <sub>Presentation › Slides and layouts</sub>
+- [Crystal field splitting diagrams](Canvas-Reactions-and-Schemes#d-orbital-splitting-diagrams) <sub>Canvas: Reactions and schemes</sub>
 - [Crystal structures](Canvas-Reactions-and-Schemes#crystal-structures) <sub>Canvas: Reactions and schemes</sub>
 - [Curved arrows](Canvas-Toolbox#arrows-mechanism-symbols-shapes-and-brackets) <sub>Canvas: Toolbox</sub>
 - [Custom shows and Set Up Slide Show](Presentation#custom-shows-and-set-up-slide-show) <sub>Presentation › Giving the show</sub>
@@ -109,6 +110,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 
 ## D
 
+- [d-Orbital splitting diagrams](Canvas-Reactions-and-Schemes#d-orbital-splitting-diagrams) <sub>Canvas: Reactions and schemes</sub>
 - [Dark mode](Canvas-Page-and-Styles#reading-mode) <sub>Canvas: Page, styles and colors</sub>
 - [Dark page](Canvas-Page-and-Styles#reading-mode) <sub>Canvas: Page, styles and colors</sub>
 - [Dashboards](Spreadsheet#dashboards) <sub>Spreadsheet</sub>
@@ -131,6 +133,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [E-factor](Canvas-Reactions-and-Schemes#stoichiometry-table) <sub>Canvas: Reactions and schemes</sub>
 - [Edit ▸ Settings](Getting-Started#edit--settings) <sub>Getting started</sub>
 - [Editing drawings inside Word, PowerPoint and Excel (Windows)](Files-and-Sharing#editing-drawings-inside-word-powerpoint-and-excel-windows) <sub>Files and sharing › Copy and paste</sub>
+- [Electron Count in the Side Panel](Canvas-Analysis-Panel#electron-count-in-the-side-panel) <sub>Canvas: Analysis panel</sub>
 - [Elemental analysis](Canvas-Analysis-Panel#the-analysis-panel) <sub>Canvas: Analysis panel</sub>
 - [Energy diagrams](Canvas-Reactions-and-Schemes#energy-diagrams) <sub>Canvas: Reactions and schemes</sub>
 - [Energy diagrams from Gaussian and ORCA files](Canvas-Reactions-and-Schemes#energy-diagrams-from-gaussian-and-orca-files) <sub>Canvas: Reactions and schemes</sub>
