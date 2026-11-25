@@ -4,22 +4,22 @@
 
 **View ▸ Toolboxes** can show more toolboxes besides the drawing tools:
 
-- **Toolbox: Structure**: Clean Up, Clean Up Options, frames, fills, highlights, terminal methyls, H atoms, aromatic circles, stereo labels, ID labels, captions, descriptors, Number Compounds, Contract Label, Expand Label, Expand Label Fully, Add Hapto Bond (η) and Structure from Name or SMILES.
-- **Toolbox: Object**: align, distribute, flip, rotate, and bring to front or send to back.
-- **Toolbox: Templates**: every template in one scrolling grid, under the names of their palettes.
+- **Toolbox: Structure**: Clean Up, frames, fills, Structure from Name or SMILES, highlights, aromatic circles, stereo labels, ID labels, captions, descriptors, Number Compounds, Contract Label, Expand Label, Expand Label Fully and Add Hapto Bond (η).
+- **Toolbox: Object**: align, distribute, arrange in a row, column or grid, 3-D Rotation, flip, rotate, and bring to front or send to back.
+- **Toolbox: Templates**: one button for each family of templates (ring systems, heterocycles, amino acids, sugars and so on, and My templates). A button stamps the family's template you used last; its corner arrow, a right-click or a long press opens the whole family to pick from.
 - **Toolbox: Colors**: pick **Color**, **Highlight** or **Fill**, then click a swatch to apply it to the selection. Your palettes are there too, and in Highlight mode your highlight styles.
-- **Toolbox: Highlight**: Smooth, Center, Soft, Outline only, Shadow and Glow switches for the selected highlight, **Save Style…**, and every style, ready to click.
+- **Toolbox: Highlight**: Highlight, Remove Highlight and **Save Style…**, then Smooth, Center, Soft, Outline, Shadow and Glow switches for the selected highlight, and every style, ready to click.
 - **Toolbox: Text Formatting**: the same bar that shows while you type, kept in a toolbox you can dock or float (while it shows, the bar above the text stays hidden, so there is only one): bold, italic, underline, sub- and superscript, **CH₃** (a formula in one click: CH2Cl2 becomes CH₂Cl₂, charges go up), **(R)** (stereodescriptors and prefixes in italics in one click: (2R,3S)-, (E)-, cis-, tert-, n-Bu; again restores them upright), font, size and color, alignment, bullets, numbering and indents, line and paragraph spacing and the box width, links, and the Greek letters and symbols (**αΩ**; Insert ▸ Symbol has every other character). It works on the text being typed, on the whole of each selected caption, and in documents (where the Home tab sets the font, size and spacing).
 - **Toolbox: Guides**: your own guides and grid, with ruler ticks and snapping (see [Moving, rotating and the Format menu](Canvas-Moving-and-Rotating#moving-rotating-and-the-format-menu)).
 - **Toolbox: My Toolbox**: the tools and commands you choose yourself (see below).
 
 Five more toolboxes stay hidden until you open them, and come out on their own while their kind of object is selected (and go away again after). One you open yourself stays open, and one you close stays closed until you select something else.
 
-- **Toolbox: Smart Schemes**: make, convert, ungroup, lay out (including Clean Up Cycle) and set up Smart Schemes, with the stoichiometry table, Check Balance, Map Atoms and Animate.
-- **Toolbox: Diagrams**: energy, MO and torsional energy diagrams, orbitals, transition state brackets, Newman projections and other diagrams, and the commands that edit them.
+- **Toolbox: Smart Schemes**: make, convert, ungroup and lay out (including Clean Up Cycle) Smart Schemes, with the stoichiometry table, Check Balance, Map Atoms and Animate.
+- **Toolbox: Diagrams**: energy, MO and torsional energy diagrams, orbitals, transition state brackets, and Newman projections. (Other diagrams are under **Insert ▸ Diagram** on the ribbon.)
 - **Toolbox: Tables and Charts**: tables, R-group and stoichiometry tables, charts, TLC plates and gels.
 - **Toolbox: Biopolymers**: Structure from Sequence and the amino acid, sugar and nucleic acid templates. (It has no object of its own, so it only opens from the menu.)
-- **Toolbox: Perspective and 3-D**: 3-D models, 3-D Rotation, Flatten, depth shading, chairs and ring flips, Newman projections, crystal structures, and the perspective, conformer and projection templates. It comes out for atoms with 3-D positions.
+- **Toolbox: Perspective and 3-D**: 3-D models, 3-D Rotation, Flatten, depth shading, chairs and ring flips, crystal structures, and the perspective, conformer and projection templates. It comes out for atoms with 3-D positions.
 
 ### Customize Toolboxes
 
@@ -40,9 +40,11 @@ Five more toolboxes stay hidden until you open them, and come out on their own w
 - Every change shows at once in the toolbox itself. **Undo** (or Ctrl+Z) takes changes back one at a time, and **Reset This Toolbox** puts a toolbox back as it came, grid and all. The grids are kept with your settings, so **Edit ▸ Settings File ▸ Export Settings** takes them to another computer.
 - Clear **Jiggle icons** to keep them still. They never jiggle when Windows is set to show fewer animations (Settings ▸ Accessibility ▸ Visual effects ▸ Animation effects off), or the same setting on a Mac.
 
-The Templates, Colors and side panel toolboxes are laid out by the app; they can be renamed, hidden, moved in the list and (except the side panel) deleted.
+The toolboxes come with only the commands that make or act on things: a command that edits or sets up one selected object (Edit Energy Diagram, Depth Shading Settings, Convert Diagram to Shapes and so on) is on that object's right-click menu. Each fills its grid, with no empty cells; Customize Toolboxes can put any command in My Toolbox or a toolbox of your own.
 
-To move a toolbox, unlock it first: click the padlock on its title bar (or right-click the toolbox and choose **Unlock**). Each toolbox locks on its own, and its padlock stays in view when locked: down the left end of a toolbox docked at the top or bottom, or in the slim row over one docked at a side. The padlock in the top bar (or **View ▸ Toolboxes ▸ Lock Toolboxes**) locks or unlocks them all at once. Then drag a toolbox by its title to the left, right, top or bottom edge of the drawing to dock it there, or anywhere else to float it. Right-click a toolbox's title for **Dock Left**, **Dock Right**, **Dock at the Top**, **Dock at the Bottom**, **Float** and more. The side panel (Style, and in the other modes Warnings and Analysis) is a toolbox too: it starts floating at the top right of the drawing, and moves, docks and locks like the others. Its arrow (or **View ▸ Side Panel**) folds it to a strip, separately in each mode. The app remembers where you left them.
+The Highlight, Colors and side panel toolboxes are laid out by the app; they can be renamed, hidden, moved in the list and (except the side panel) deleted.
+
+To move a toolbox, unlock it first: click the padlock on its title bar (or right-click the toolbox and choose **Unlock**). Each toolbox locks on its own, and its padlock stays in view when locked: down the left end of a toolbox docked at the top or bottom, or in the slim row over one docked at a side. The padlock in the top bar (or **View ▸ Toolboxes ▸ Lock Toolboxes**) locks or unlocks them all at once. Then drag a toolbox by its title to the left, right, top or bottom edge of the drawing to dock it there, or anywhere else to float it. Right-click a toolbox's title for **Dock Left**, **Dock Right**, **Dock at the Top**, **Dock at the Bottom**, **Float** and more. In the web version the Drawing Tools start floating at the top left of the drawing (in the desktop app, docked down the left side). The side panel (Style, and in the other modes Warnings and Analysis) is a toolbox too: it starts floating at the top right of the drawing, and moves, docks and locks like the others. Its arrow (or **View ▸ Side Panel**) folds it to a strip, separately in each mode. The app remembers where you left them.
 
 ## The right-click menu
 
