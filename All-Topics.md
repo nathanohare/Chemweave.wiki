@@ -420,7 +420,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Speaker notes](Presentation#presenter-view) <sub>Presentation › Giving the show</sub>
 - [Spectra pages](SI-Project#spectra-pages) <sub>SI Project</sub>
 - [Spelling, grammar and word count](Document#spelling-grammar-and-word-count) <sub>Document</sub>
-- [Split View](Files-and-Sharing#split-view) <sub>Files and sharing</sub>
+- [Split Screen](Files-and-Sharing#split-screen) <sub>Files and sharing</sub>
 - [Spreadsheet](Keyboard-and-Mouse#spreadsheet) <sub>Keyboard and mouse › In a presentation, spreadsheet or document</sub>
 - [Stable and Latest updates](Getting-Started#updates) <sub>Getting started › Installing</sub>
 - [Starting a deck](Presentation#starting-a-deck) <sub>Presentation</sub>
