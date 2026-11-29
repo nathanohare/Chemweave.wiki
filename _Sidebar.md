@@ -29,6 +29,7 @@
 
 - [Libraries and Find Structure](Libraries)
 - [Importing an SI with AI](SI-Import-with-AI)
+- [Command line and AI assistants](Command-Line)
 - [Files and sharing](Files-and-Sharing)
 - [Troubleshooting](Troubleshooting)
 - [Feedback, problems and ideas](Feedback)

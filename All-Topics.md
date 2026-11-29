@@ -84,6 +84,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Colors and palettes](Canvas-Page-and-Styles#colors-and-palettes) <sub>Canvas: Page, styles and colors</sub>
 - [Combo, histogram, box, bubble and radar charts](Spreadsheet#combo-histogram-box-bubble-and-radar-charts) <sub>Spreadsheet › Charts</sub>
 - [Command search](Getting-Started#search-altq) <sub>Getting started › A tour of the window</sub>
+- [Commands](Command-Line#commands) <sub>Command line and AI assistants</sub>
 - [Comments](Document#comments) <sub>Document</sub>
 - [Comments](Presentation#comments) <sub>Presentation</sub>
 - [Compare and Combine](Document#compare-and-combine) <sub>Document › Tracked changes</sub>
@@ -257,6 +258,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Links and bookmarks](Document#links-and-bookmarks) <sub>Document</sub>
 - [Links in text](Canvas-Text-and-Captions#links-in-text) <sub>Canvas: Text and captions</sub>
 - [Linux](Getting-Started#linux) <sub>Getting started › Installing</sub>
+- [Live link: the assistant and the open window](Command-Line#live-link-the-assistant-and-the-open-window) <sub>Command line and AI assistants</sub>
 - [Lone pairs](Canvas-Toolbox#arrows-mechanism-symbols-shapes-and-brackets) <sub>Canvas: Toolbox</sub>
 - [Look of the window](Getting-Started#the-look-of-the-window) <sub>Getting started › A tour of the window</sub>
 
@@ -268,6 +270,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Map Atoms](Canvas-Reactions-and-Schemes#map-atoms) <sub>Canvas: Reactions and schemes</sub>
 - [Markup views and reviewers](Document#markup-views-and-reviewers) <sub>Document › Tracked changes</sub>
 - [Mass fragmentation](Canvas-Analysis-Panel#mass-fragmentation) <sub>Canvas: Analysis panel</sub>
+- [MCP server for AI assistants](Command-Line#mcp-server-for-ai-assistants) <sub>Command line and AI assistants</sub>
 - [Mechanism arrows](Canvas-Toolbox#arrows-mechanism-symbols-shapes-and-brackets) <sub>Canvas: Toolbox</sub>
 - [Menu bar](Getting-Started#the-menu-bar) <sub>Getting started › A tour of the window</sub>
 - [Merged cells and tables in cells](Document#merged-cells-and-tables-in-cells) <sub>Document › Tables</sub>

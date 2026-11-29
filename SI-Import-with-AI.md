@@ -891,7 +891,7 @@ Final report to the chemist: what was imported and from where, counts, every ope
 
 Found something wrong here, or a Chemweave problem? Tell the chemist: **Help ▸ Send Feedback…**. Don't include unpublished data.
 
-← [Libraries and Find Structure](Libraries) · [Files and sharing](Files-and-Sharing) →
+← [Libraries and Find Structure](Libraries) · [Command line and AI assistants](Command-Line) →
 
 ---
 
