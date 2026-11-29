@@ -20,6 +20,7 @@ Open files with **File ▸ Open…** (Ctrl+O), or drop them onto the window. Pic
 ### ChemDraw files
 
 - **.cdxml** is the default for canvases. When you save a ChemDraw file you opened, only what you changed is rewritten, so the rest stays exactly as ChemDraw wrote it.
+- **A damaged .cdxml file** (cut off by a failed copy or sync, say) doesn't open quietly. Chemweave says the file is damaged and asks **Cancel** or **Open Anyway**. Open Anyway shows what could be read as a new, unsaved drawing named like **File (Recovered).cdxml**, with a note that it is incomplete. The original is not changed, and **Save** asks for a new name, so the incomplete drawing can't replace it by accident.
 - **.cdx** is ChemDraw's binary format. It opens and saves, and it is what ChemDraw reads from the clipboard.
 - **Other programs' chemistry files** open as canvases in your drawing style, at your bond length: molfiles (.mol, V2000 and V3000), reaction files (.rxn, V2000 and V3000), Marvin documents (.mrv), Ketcher drawings (.ket), Chemical Markup Language (.cml) and ChemDoodle JSON (.json). Abbreviations the file marks (OMe, Boc) come back as labels, and a reaction keeps its starting materials, reagents and products. **Save As** writes them too, and .sdf (one record per structure). These formats hold less than .cdxml: molfiles and SD files keep the structures only, RXN the first reaction step, ChemDoodle JSON the structures and arrows, and Marvin, Ketcher and CML the structures, straight arrows, + signs and text. Molfiles, SD and RXN files are written as V2000, which every program reads, except that a file opened as V3000 is saved back as V3000, and a structure with more than 999 atoms or bonds is always written as V3000. The save message says what was left out, and AutoSave leaves these files alone. ACD/ChemSketch's .sk2 has no published description, so it can't be read: save from ChemSketch as .mol instead.
 - **.cds** is a ChemDraw style sheet. It opens like a drawing, and the app offers to keep its settings (bond length, line widths, label font) as one of your own drawing styles, so you can pick it in **Drawing Style** in any mode or start new drawings in it. Style sheets open but are never written back to: Save asks for a .cdxml or .cdx file.
@@ -209,7 +210,7 @@ Type in the box to filter the list, or type the name of any font installed on yo
 
 The first fourteen are free fonts (SIL Open Font License) that come with the app. When you use them in a document or slide deck, they are saved inside the .docx or .pptx file, so it looks the same in Word or PowerPoint on a computer that doesn't have them. Only the fonts you used are included. Fonts from your own computer are not embedded, as Word does by default for fonts that may not be shared.
 
-← [Libraries and Find Structure](Libraries) · [Troubleshooting](Troubleshooting) →
+← [Importing an SI with AI](SI-Import-with-AI) · [Troubleshooting](Troubleshooting) →
 
 ---
 

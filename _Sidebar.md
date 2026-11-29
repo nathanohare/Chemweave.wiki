@@ -28,6 +28,7 @@
 **Everything else**
 
 - [Libraries and Find Structure](Libraries)
+- [Importing an SI with AI](SI-Import-with-AI)
 - [Files and sharing](Files-and-Sharing)
 - [Troubleshooting](Troubleshooting)
 - [Feedback, problems and ideas](Feedback)

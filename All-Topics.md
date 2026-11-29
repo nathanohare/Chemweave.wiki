@@ -59,9 +59,12 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Charts of levels: Sankey, treemap and decomposition tree](Spreadsheet#charts-of-levels-sankey-treemap-and-decomposition-tree) <sub>Spreadsheet › Charts</sub>
 - [Check Against SI](Document#linking-a-manuscript-to-its-si-project) <sub>Document › Compound numbers</sub>
 - [Check Balance](Canvas-Reactions-and-Schemes#check-balance) <sub>Canvas: Reactions and schemes</sub>
+- [Check the version](SI-Import-with-AI#check-the-version) <sub>Importing an SI with AI</sub>
+- [Check your work](SI-Import-with-AI#check-your-work) <sub>Importing an SI with AI</sub>
 - [Checking a figure for a journal](Files-and-Sharing#checking-a-figure-for-a-journal) <sub>Files and sharing › File types</sub>
 - [Checking NMR data](Canvas-Analysis-Panel#predicted-nmr) <sub>Canvas: Analysis panel</sub>
 - [Checking your data](SI-Project#checking-your-data) <sub>SI Project</sub>
+- [Checklist](SI-Import-with-AI#checklist) <sub>Importing an SI with AI</sub>
 - [Chem4Word structures and other programs' data](Document#chem4word-structures-and-other-programs-data) <sub>Document › Objects from other programs</sub>
 - [ChemDraw files](Files-and-Sharing#chemdraw-files) <sub>Files and sharing › File types</sub>
 - [Chemistry functions](Spreadsheet#chemistry-functions) <sub>Spreadsheet › Formulas</sub>
@@ -69,6 +72,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Chemistry toolbox](Document#the-chemistry-toolbox) <sub>Document</sub>
 - [Chemistry toolbox](Spreadsheet#the-chemistry-toolbox) <sub>Spreadsheet</sub>
 - [Chiral flag](Canvas-Chemistry-Menu#stereochemistry) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
+- [Choose how to work](SI-Import-with-AI#choose-how-to-work) <sub>Importing an SI with AI</sub>
 - [Choosing what the panel shows](Canvas-Analysis-Panel#choosing-what-the-panel-shows) <sub>Canvas: Analysis panel</sub>
 - [CIF files](Canvas-Reactions-and-Schemes#crystal-structures) <sub>Canvas: Reactions and schemes</sub>
 - [Citation styles](Document#citation-styles) <sub>Document › References and bibliography</sub>
@@ -90,6 +94,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Compound library](Libraries#the-compound-library) <sub>Libraries and Find Structure</sub>
 - [Compound numbers](Canvas-Reactions-and-Schemes#number-compounds) <sub>Canvas: Reactions and schemes</sub>
 - [Compound numbers](Document#compound-numbers) <sub>Document</sub>
+- [Compounds](SI-Import-with-AI#compounds) <sub>Importing an SI with AI</sub>
 - [Compounds](SI-Project#compounds) <sub>SI Project</sub>
 - [Conditional formatting](Spreadsheet#conditional-formatting) <sub>Spreadsheet › Formatting</sub>
 - [Conformers](Canvas-Chemistry-Menu#3-d-model) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
@@ -99,9 +104,11 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Copy as SVG](Files-and-Sharing#copy-and-paste) <sub>Files and sharing</sub>
 - [Copying from ChemDraw](Getting-Started#copying-from-chemdraw) <sub>Getting started › Opening your first ChemDraw file</sub>
 - [Copying slides between decks](Presentation#copying-slides-between-decks) <sub>Presentation › Slides and layouts</sub>
+- [Critical rules](SI-Import-with-AI#critical-rules) <sub>Importing an SI with AI</sub>
 - [Crystal field splitting diagrams](Canvas-Reactions-and-Schemes#d-orbital-splitting-diagrams) <sub>Canvas: Reactions and schemes</sub>
 - [Crystal structures](Canvas-Reactions-and-Schemes#crystal-structures) <sub>Canvas: Reactions and schemes</sub>
 - [Curved arrows](Canvas-Toolbox#arrows-mechanism-symbols-shapes-and-brackets) <sub>Canvas: Toolbox</sub>
+- [Custom sections, tables and figures](SI-Import-with-AI#custom-sections-tables-and-figures) <sub>Importing an SI with AI › Sections</sub>
 - [Custom shows and Set Up Slide Show](Presentation#custom-shows-and-set-up-slide-show) <sub>Presentation › Giving the show</sub>
 - [Custom Slide Show](Presentation#custom-shows-and-set-up-slide-show) <sub>Presentation › Giving the show</sub>
 - [Customize the Ribbon](Getting-Started#customize-the-ribbon) <sub>Getting started › Edit ▸ Settings</sub>
@@ -115,6 +122,8 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Dark page](Canvas-Page-and-Styles#reading-mode) <sub>Canvas: Page, styles and colors</sub>
 - [Dashboards](Spreadsheet#dashboards) <sub>Spreadsheet</sub>
 - [Data Analysis (the Analysis ToolPak)](Spreadsheet#data-analysis-the-analysis-toolpak) <sub>Spreadsheet › Analysis: PivotTables, What-If and the Analysis ToolPak</sub>
+- [Data integrity](SI-Import-with-AI#data-integrity) <sub>Importing an SI with AI</sub>
+- [Data sections and IDs](SI-Import-with-AI#data-sections-and-ids) <sub>Importing an SI with AI › Sections</sub>
 - [Data validation](Spreadsheet#data-validation) <sub>Spreadsheet</sub>
 - [Date on slides](Presentation#header-and-footer-date-and-slide-number) <sub>Presentation › Text</sub>
 - [Depth shading](Canvas-Moving-and-Rotating#depth-shading) <sub>Canvas: Moving and rotating › Rotating a structure in perspective</sub>
@@ -130,7 +139,6 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 
 ## E
 
-- [E-factor](Canvas-Reactions-and-Schemes#stoichiometry-table) <sub>Canvas: Reactions and schemes</sub>
 - [Edit ▸ Settings](Getting-Started#edit--settings) <sub>Getting started</sub>
 - [Editing drawings inside Word, PowerPoint and Excel (Windows)](Files-and-Sharing#editing-drawings-inside-word-powerpoint-and-excel-windows) <sub>Files and sharing › Copy and paste</sub>
 - [Electron Count in the Side Panel](Canvas-Analysis-Panel#electron-count-in-the-side-panel) <sub>Canvas: Analysis panel</sub>
@@ -139,6 +147,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Energy diagrams from Gaussian and ORCA files](Canvas-Reactions-and-Schemes#energy-diagrams-from-gaussian-and-orca-files) <sub>Canvas: Reactions and schemes</sub>
 - [Equations](Document#equations) <sub>Document</sub>
 - [Equations](Presentation#equations) <sub>Presentation</sub>
+- [Equivalents](Canvas-Reactions-and-Schemes#stoichiometry-table) <sub>Canvas: Reactions and schemes</sub>
 - [Exact mass](Canvas-Analysis-Panel#the-analysis-panel) <sub>Canvas: Analysis panel</sub>
 - [Excel keys](Keyboard-and-Mouse#in-a-presentation-spreadsheet-or-document) <sub>Keyboard and mouse</sub>
 - [Export and Import Settings](Getting-Started#edit--settings) <sub>Getting started</sub>
@@ -146,6 +155,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 ## F
 
 - [Ferrocene](Canvas-Toolbox#metal-complexes) <sub>Canvas: Toolbox</sub>
+- [Fields](SI-Import-with-AI#fields) <sub>Importing an SI with AI › Compounds</sub>
 - [Fields, dates and Quick Parts](Document#fields-dates-and-quick-parts) <sub>Document</sub>
 - [File types](Files-and-Sharing#file-types) <sub>Files and sharing</sub>
 - [Find and replace](Document#find-and-replace) <sub>Document</sub>
@@ -171,6 +181,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Gaussian](Canvas-Reactions-and-Schemes#energy-diagrams-from-gaussian-and-orca-files) <sub>Canvas: Reactions and schemes</sub>
 - [Gaussian and ORCA input files](Canvas-Chemistry-Menu#3-d-model) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [Gels](Canvas-Reactions-and-Schemes#tlc-plates-and-gels) <sub>Canvas: Reactions and schemes</sub>
+- [General procedures](SI-Import-with-AI#general-procedures) <sub>Importing an SI with AI › Sections</sub>
 - [General procedures](SI-Project#general-procedures) <sub>SI Project › Compounds</sub>
 - [Get Data and the Query Editor](Spreadsheet#get-data-and-the-query-editor) <sub>Spreadsheet</sub>
 - [Getting help](Troubleshooting#getting-help) <sub>Troubleshooting</sub>
@@ -196,12 +207,15 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Holding structures in a diagram](Design#holding-structures-in-a-diagram) <sub>Design › Diagrams</sub>
 - [Hotkeys](Keyboard-and-Mouse#changing-keyboard-shortcuts) <sub>Keyboard and mouse</sub>
 - [How keyboard shortcuts work in a drawing](Keyboard-and-Mouse#how-keyboard-shortcuts-work-in-a-drawing) <sub>Keyboard and mouse</sub>
+- [HPLC and SFC](SI-Import-with-AI#hplc-and-sfc) <sub>Importing an SI with AI › Importing each kind of data</sub>
 - [HRMS](Canvas-Analysis-Panel#the-analysis-panel) <sub>Canvas: Analysis panel</sub>
+- [HRMS](SI-Import-with-AI#hrms) <sub>Importing an SI with AI › Importing each kind of data</sub>
 
 ## I
 
 - [Icons](Design#icons) <sub>Design</sub>
 - [Importing an existing SI](SI-Project#importing-an-existing-si) <sub>SI Project</sub>
+- [Importing each kind of data](SI-Import-with-AI#importing-each-kind-of-data) <sub>Importing an SI with AI</sub>
 - [In a presentation, spreadsheet or document](Keyboard-and-Mouse#in-a-presentation-spreadsheet-or-document) <sub>Keyboard and mouse</sub>
 - [Index](Document#index) <sub>Document</sub>
 - [Ink](Presentation#laser-pointer-pen-and-highlighter) <sub>Presentation › Giving the show</sub>
@@ -273,6 +287,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Navigating the page](Canvas-Page-and-Styles#navigating-the-page) <sub>Canvas: Page, styles and colors</sub>
 - [Navigating with the keyboard](Keyboard-and-Mouse#navigating-with-the-keyboard) <sub>Keyboard and mouse</sub>
 - [Newman and sawhorse projections](Canvas-Chemistry-Menu#newman-and-sawhorse-projections) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
+- [NMR](SI-Import-with-AI#nmr) <sub>Importing an SI with AI › Importing each kind of data</sub>
 - [NMR impurity peaks](Canvas-Chemistry-Menu#knowledge-base) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [NMR prediction](Canvas-Analysis-Panel#predicted-nmr) <sub>Canvas: Analysis panel</sub>
 - [Notes and comments](Spreadsheet#notes-and-comments) <sub>Spreadsheet</sub>
@@ -310,6 +325,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Pictures and tables](Canvas-Pictures-and-References#pictures-and-tables) <sub>Canvas: Pictures, hand drawings and references</sub>
 - [Pictures with a white background](Design#pictures-with-a-white-background) <sub>Design › Icons</sub>
 - [Pictures, shapes and text boxes](Spreadsheet#pictures-shapes-and-text-boxes) <sub>Spreadsheet</sub>
+- [Pitfalls](SI-Import-with-AI#pitfalls) <sub>Importing an SI with AI</sub>
 - [PivotTables](Spreadsheet#pivottables) <sub>Spreadsheet › Analysis: PivotTables, What-If and the Analysis ToolPak</sub>
 - [pKa tables](Canvas-Chemistry-Menu#knowledge-base) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [Pointing at a bond](Keyboard-and-Mouse#pointing-at-a-bond) <sub>Keyboard and mouse</sub>
@@ -327,7 +343,9 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Printing](Files-and-Sharing#printing) <sub>Files and sharing</sub>
 - [Printing](Spreadsheet#printing) <sub>Spreadsheet</sub>
 - [Printing handouts](Presentation#printing-handouts) <sub>Presentation</sub>
-- [Process mass intensity (PMI)](Canvas-Reactions-and-Schemes#stoichiometry-table) <sub>Canvas: Reactions and schemes</sub>
+- [Project and front matter](SI-Import-with-AI#project-and-front-matter) <sub>Importing an SI with AI</sub>
+- [Project files](SI-Import-with-AI#project-files) <sub>Importing an SI with AI</sub>
+- [Project folder](SI-Import-with-AI#the-project-folder) <sub>Importing an SI with AI</sub>
 - [project's page](SI-Project#the-projects-page) <sub>SI Project</sub>
 - [Property columns](Spreadsheet#property-columns) <sub>Spreadsheet › Structures in cells</sub>
 - [PubChem](Canvas-Chemistry-Menu#pubchem) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
@@ -343,6 +361,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Reading Mode](Canvas-Page-and-Styles#reading-mode) <sub>Canvas: Page, styles and colors</sub>
 - [Reading View](Presentation#outline-view-notes-page-and-reading-view) <sub>Presentation › Slides and layouts</sub>
 - [Ready-made layouts](Design#ready-made-layouts) <sub>Design</sub>
+- [Reagent](Canvas-Reactions-and-Schemes#stoichiometry-table) <sub>Canvas: Reactions and schemes</sub>
 - [Reagent safety](Canvas-Chemistry-Menu#knowledge-base) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [Reagent tables](Spreadsheet#reagent-tables) <sub>Spreadsheet › Structures in cells</sub>
 - [Reagents and conditions on an arrow](Canvas-Reactions-and-Schemes#reagents-and-conditions-on-an-arrow) <sub>Canvas: Reactions and schemes</sub>
@@ -355,6 +374,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [References and bibliography](Document#references-and-bibliography) <sub>Document</sub>
 - [References as text](Canvas-Pictures-and-References#references-as-text) <sub>Canvas: Pictures, hand drawings and references</sub>
 - [Rehearse Timings and Record](Presentation#rehearse-timings-and-record) <sub>Presentation › Giving the show</sub>
+- [Reporting a problem with the window or a file](Troubleshooting#reporting-a-problem-with-the-window-or-a-file) <sub>Troubleshooting</sub>
 - [Resizing with handles](Keyboard-and-Mouse#resizing-with-handles) <sub>Keyboard and mouse</sub>
 - [Restrict Editing and form fields](Document#restrict-editing-and-form-fields) <sub>Document</sub>
 - [Reusing slides from another file](Presentation#reusing-slides-from-another-file) <sub>Presentation › Slides and layouts</sub>
@@ -386,6 +406,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Scrolling and zooming](Keyboard-and-Mouse#scrolling-and-zooming) <sub>Keyboard and mouse</sub>
 - [Search (Alt+Q)](Getting-Started#search-altq) <sub>Getting started › A tour of the window</sub>
 - [Sections](Document#sections) <sub>Document › Pages, columns, headers and footers</sub>
+- [Sections](SI-Import-with-AI#sections) <sub>Importing an SI with AI</sub>
 - [Sections](Presentation#sections) <sub>Presentation › Slides and layouts</sub>
 - [Sections](SI-Project#sections) <sub>SI Project</sub>
 - [Select and eraser](Canvas-Toolbox#select-and-eraser) <sub>Canvas: Toolbox</sub>
@@ -423,6 +444,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Split Screen](Files-and-Sharing#split-screen) <sub>Files and sharing</sub>
 - [Spreadsheet](Keyboard-and-Mouse#spreadsheet) <sub>Keyboard and mouse › In a presentation, spreadsheet or document</sub>
 - [Stable and Latest updates](Getting-Started#updates) <sub>Getting started › Installing</sub>
+- [Start your assistant](SI-Import-with-AI#start-your-assistant) <sub>Importing an SI with AI</sub>
 - [Starting a deck](Presentation#starting-a-deck) <sub>Presentation</sub>
 - [Starting a design](Design#starting-a-design) <sub>Design</sub>
 - [Starting a document](Document#starting-a-document) <sub>Document</sub>
@@ -439,6 +461,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Structures](Design#structures) <sub>Design › Icons</sub>
 - [Structures and pictures in the text](Document#structures-and-pictures-in-the-text) <sub>Document</sub>
 - [Structures from a PDF](Canvas-Pictures-and-References#structures-from-pictures-and-hand-drawings) <sub>Canvas: Pictures, hand drawings and references</sub>
+- [Structures from ChemDraw](SI-Import-with-AI#structures-from-chemdraw) <sub>Importing an SI with AI › Importing each kind of data</sub>
 - [Structures from pictures and hand drawings](Canvas-Pictures-and-References#structures-from-pictures-and-hand-drawings) <sub>Canvas: Pictures, hand drawings and references</sub>
 - [Structures in cells](Spreadsheet#structures-in-cells) <sub>Spreadsheet</sub>
 - [Structures in Office files](Files-and-Sharing#structures-in-office-files) <sub>Files and sharing › File types</sub>
@@ -460,7 +483,10 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Templates for a design](Design#ready-made-layouts) <sub>Design</sub>
 - [Text](Presentation#text) <sub>Presentation</sub>
 - [Text and captions](Canvas-Text-and-Captions#text-and-captions) <sub>Canvas: Text and captions</sub>
+- [Text and tables from Word or PDF](SI-Import-with-AI#text-and-tables-from-word-or-pdf) <sub>Importing an SI with AI › Importing each kind of data</sub>
+- [Text markup](SI-Import-with-AI#text-markup) <sub>Importing an SI with AI</sub>
 - [Text read as chemistry](Canvas-Text-and-Captions#text-read-as-chemistry) <sub>Canvas: Text and captions</sub>
+- [Text-only assistants](SI-Import-with-AI#text-only-assistants) <sub>Importing an SI with AI</sub>
 - [Text, periodic table and fragmentation](Canvas-Toolbox#text-periodic-table-and-fragmentation) <sub>Canvas: Toolbox</sub>
 - [Text, tables and figures](SI-Project#text-tables-and-figures) <sub>SI Project › Sections</sub>
 - [Themes and style sets](Document#themes-and-style-sets) <sub>Document</sub>
@@ -511,6 +537,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Windows, without installing (portable copy)](Getting-Started#windows-without-installing-portable-copy) <sub>Getting started › Installing</sub>
 - [Word keys](Keyboard-and-Mouse#in-a-presentation-spreadsheet-or-document) <sub>Keyboard and mouse</sub>
 - [Work that seems lost](Troubleshooting#work-that-seems-lost) <sub>Troubleshooting</sub>
+- [Workflow](SI-Import-with-AI#workflow) <sub>Importing an SI with AI</sub>
 - [Working with cells](Spreadsheet#working-with-cells) <sub>Spreadsheet</sub>
 - [Workspaces](Files-and-Sharing#workspaces) <sub>Files and sharing</sub>
 - [Wrapping and text boxes](Document#wrapping-and-text-boxes) <sub>Document › Structures and pictures in the text</sub>

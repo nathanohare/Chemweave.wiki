@@ -1,6 +1,6 @@
 This page covers the problems people meet most often: Chemweave won't install or start, settings that went wrong, work that seems lost, and where Chemweave keeps its files. If your problem isn't here, see [Feedback, problems and ideas](Feedback).
 
-**On this page:** [Installing and starting](#installing-and-starting) · [Settings](#settings) · [Work that seems lost](#work-that-seems-lost) · [Slow or stuck](#slow-or-stuck) · [Getting help](#getting-help)
+**On this page:** [Installing and starting](#installing-and-starting) · [Settings](#settings) · [Work that seems lost](#work-that-seems-lost) · [Slow or stuck](#slow-or-stuck) · [Reporting a problem with the window or a file](#reporting-a-problem-with-the-window-or-a-file) · [Getting help](#getting-help)
 
 ## Installing and starting
 
@@ -43,6 +43,17 @@ How often copies are made, and how many versions are kept, is in **File ▸ Vers
 - **A big drawing is slow:** **View ▸ Developer Tools** adds a Speed panel to the side panel that shows how long each frame takes. A report with those numbers (and the file, if you can share it) helps most.
 - **"The chemistry engine is still loading":** the first start after installing can take a few seconds longer. If it never finishes, report it with **Help ▸ Report a Problem…**.
 - **A file takes a long time to open, or never does:** report it with the file if you can, from **Help ▸ Report a Problem…**.
+
+## Reporting a problem with the window or a file
+
+These developer tools are in the **Developer** menu once **View ▸ Developer Tools** is on.
+
+- **Naming a part of the window in a report:** with **View ▸ Developer Tools** on, **Developer ▸ Inspect Element** (Ctrl+Alt+Shift+I) names whatever you point at, with its size and spacing. Click a part, then **Copy Description** to paste a short description that says exactly which part you mean. Esc stops.
+- **Marking several parts on a screenshot:** **Developer ▸ Annotate Window** (Ctrl+Alt+Shift+N) puts a numbered box on each part you click or drag round, named for you, with a note to type. Take the screenshot with your system's own tool, then **Copy Notes** for the matching numbered list. Ctrl+Z takes the last mark away; Esc finishes.
+- **Checking what a file keeps:** **Developer ▸ Round-Trip Check…** saves the open document in its own file type (CDXML, PowerPoint, Word or Excel), reads it straight back and lists anything lost or changed, such as a label's alignment or an atom that came back as text. Nothing is written to disk. **Copy List** puts the list on the clipboard for a report.
+- **Seeing what a command did:** **Developer ▸ Command Log** lists each command as it runs, how it was run and how many undo steps it made, beside the Undo History. Every command should be undone in one step; one that is not is marked in red.
+- **Seeing the window at another size:** **Developer ▸ Window Size…** sets the window to a laptop's, an iPad's or the smallest size, or one you type.
+- **Checking the window against the style guide:** **Developer ▸ Style Check** marks text cut off, covered controls, British spellings, commands not in Title Case and sizes off the standard ones, in the window as it is now. Open a menu or window and click **Check Again** to check it too.
 
 ## Getting help
 

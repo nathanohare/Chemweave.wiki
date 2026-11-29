@@ -21,6 +21,7 @@ Structures stay editable in every kind of file: double-click one on a slide, in 
 ## Everything else
 
 - **[Your libraries and Find Structure in Files](Libraries)**: the reference library (collections, tags, PDFs, PubMed, Zotero sync) and the compound library shared by every file, kept on this computer or in a shared folder, and searching a folder of files for a structure.
+- **[Importing an SI with an AI assistant](SI-Import-with-AI)**: instructions to give your AI so it can move an existing Supporting Information and its data into an SI project.
 - **[Files and sharing](Files-and-Sharing)**: every file type it opens and saves, copying to and from ChemDraw, Word and PowerPoint, Split Screen, workspaces, AutoSave, recovery after a crash, Version History, shared folders, printing and fonts.
 - **[Troubleshooting](Troubleshooting)**: the program won't install or start, a damaged settings file, work that seems lost, where settings and recovery copies are kept.
 - **[Feedback, problems and ideas](Feedback)**: how to send a feature request or report a problem from inside the program (**Help ▸ Send Feedback…**).
