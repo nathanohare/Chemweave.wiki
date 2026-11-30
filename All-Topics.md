@@ -541,6 +541,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Word keys](Keyboard-and-Mouse#in-a-presentation-spreadsheet-or-document) <sub>Keyboard and mouse</sub>
 - [Work that seems lost](Troubleshooting#work-that-seems-lost) <sub>Troubleshooting</sub>
 - [Workflow](SI-Import-with-AI#workflow) <sub>Importing an SI with AI</sub>
+- [Working in the open project](SI-Import-with-AI#working-in-the-open-project) <sub>Importing an SI with AI</sub>
 - [Working with cells](Spreadsheet#working-with-cells) <sub>Spreadsheet</sub>
 - [Workspaces](Files-and-Sharing#workspaces) <sub>Files and sharing</sub>
 - [Wrapping and text boxes](Document#wrapping-and-text-boxes) <sub>Document › Structures and pictures in the text</sub>
