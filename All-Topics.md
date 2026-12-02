@@ -323,6 +323,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Pen and touch (tablets)](Keyboard-and-Mouse#pen-and-touch-tablets) <sub>Keyboard and mouse</sub>
 - [Pen in the slide show](Presentation#laser-pointer-pen-and-highlighter) <sub>Presentation › Giving the show</sub>
 - [Ph)](Canvas-Text-and-Captions#typing-an-atom-label) <sub>Canvas: Text and captions</sub>
+- [Physical constants](Canvas-Chemistry-Menu#knowledge-base) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [Picture Format](Presentation#picture-format) <sub>Presentation › Pictures</sub>
 - [Pictures](Presentation#pictures) <sub>Presentation</sub>
 - [Pictures and tables](Canvas-Pictures-and-References#pictures-and-tables) <sub>Canvas: Pictures, hand drawings and references</sub>
@@ -365,7 +366,6 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Reading View](Presentation#outline-view-notes-page-and-reading-view) <sub>Presentation › Slides and layouts</sub>
 - [Ready-made layouts](Design#ready-made-layouts) <sub>Design</sub>
 - [Reagent](Canvas-Reactions-and-Schemes#stoichiometry-table) <sub>Canvas: Reactions and schemes</sub>
-- [Reagent safety](Canvas-Chemistry-Menu#knowledge-base) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [Reagent tables](Spreadsheet#reagent-tables) <sub>Spreadsheet › Structures in cells</sub>
 - [Reagents and conditions on an arrow](Canvas-Reactions-and-Schemes#reagents-and-conditions-on-an-arrow) <sub>Canvas: Reactions and schemes</sub>
 - [Recent files](Files-and-Sharing#recent-files) <sub>Files and sharing</sub>
