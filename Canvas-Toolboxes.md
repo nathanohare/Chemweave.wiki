@@ -11,7 +11,7 @@
 - **Toolbox: Highlight**: Highlight, Remove Highlight and **Save Style…**, then Smooth, Center, Soft, Outline, Shadow and Glow switches for the selected highlight, and every style, ready to click.
 - **Toolbox: Text Formatting**: the same bar that shows while you type, kept in a toolbox you can dock or float (while it shows, the bar above the text stays hidden, so there is only one): bold, italic, underline, sub- and superscript, **CH₃** (a formula in one click: CH2Cl2 becomes CH₂Cl₂, charges go up), **(R)** (stereodescriptors and prefixes in italics in one click: (2R,3S)-, (E)-, cis-, tert-, n-Bu; again restores them upright), font, size and color, alignment, bullets, numbering and indents, line and paragraph spacing and the box width, links, and the Greek letters and symbols (**αΩ**; Insert ▸ Symbol has every other character). It works on the text being typed, on the whole of each selected caption, and in documents (where the Home tab sets the font, size and spacing).
 - **Toolbox: Guides**: your own guides and grid, with ruler ticks and snapping (see [Moving, rotating and the Format menu](Canvas-Moving-and-Rotating#moving-rotating-and-the-format-menu)).
-- **Toolbox: My Toolbox**: the tools and commands you choose yourself (see below).
+- **Toolbox: Custom Toolbox**: the tools and commands you choose yourself (see below).
 
 Five more toolboxes stay hidden until you open them, and come out on their own while their kind of object is selected (and go away again after). One you open yourself stays open, and one you close stays closed until you select something else.
 
@@ -40,7 +40,7 @@ Five more toolboxes stay hidden until you open them, and come out on their own w
 - Every change shows at once in the toolbox itself. **Undo** (or Ctrl+Z) takes changes back one at a time, and **Reset This Toolbox** puts a toolbox back as it came, grid and all. The grids are kept with your settings, so **Edit ▸ Settings File ▸ Export Settings** takes them to another computer.
 - Clear **Jiggle icons** to keep them still. They never jiggle when Windows is set to show fewer animations (Settings ▸ Accessibility ▸ Visual effects ▸ Animation effects off), or the same setting on a Mac.
 
-The toolboxes come with only the commands that make or act on things: a command that edits or sets up one selected object (Edit Energy Diagram, Depth Shading Settings, Convert Diagram to Shapes and so on) is on that object's right-click menu. Each fills its grid, with no empty cells; Customize Toolboxes can put any command in My Toolbox or a toolbox of your own.
+The toolboxes come with only the commands that make or act on things: a command that edits or sets up one selected object (Edit Energy Diagram, Depth Shading Settings, Convert Diagram to Shapes and so on) is on that object's right-click menu. Each fills its grid, with no empty cells; Customize Toolboxes can put any command in Custom Toolbox or a toolbox of your own.
 
 The Highlight, Colors and side panel toolboxes are laid out by the app; they can be renamed, hidden, moved in the list and (except the side panel) deleted.
 

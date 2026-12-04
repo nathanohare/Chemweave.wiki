@@ -88,6 +88,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Comments](Document#comments) <sub>Document</sub>
 - [Comments](Presentation#comments) <sub>Presentation</sub>
 - [Compare and Combine](Document#compare-and-combine) <sub>Document › Tracked changes</sub>
+- [Comparing a round trip](Command-Line#comparing-a-round-trip) <sub>Command line and AI assistants › Commands</sub>
 - [Comparing two versions of a deck](Presentation#comparing-two-versions-of-a-deck) <sub>Presentation › Slides and layouts</sub>
 - [Compiling the SI](SI-Project#compiling-the-si) <sub>SI Project</sub>
 - [Compound data type](Spreadsheet#the-compound-data-type) <sub>Spreadsheet › Get Data and the Query Editor</sub>
@@ -158,6 +159,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Ferrocene](Canvas-Toolbox#metal-complexes) <sub>Canvas: Toolbox</sub>
 - [Fields](SI-Import-with-AI#fields) <sub>Importing an SI with AI › Compounds</sub>
 - [Fields, dates and Quick Parts](Document#fields-dates-and-quick-parts) <sub>Document</sub>
+- [Figure objects](Command-Line#figure-objects) <sub>Command line and AI assistants › Commands</sub>
 - [File types](Files-and-Sharing#file-types) <sub>Files and sharing</sub>
 - [Find and replace](Document#find-and-replace) <sub>Document</sub>
 - [Find Structure in Files (desktop app)](Libraries#find-structure-in-files-desktop-app) <sub>Libraries and Find Structure</sub>
@@ -398,6 +400,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 
 ## S
 
+- [Samplers](Command-Line#samplers) <sub>Command line and AI assistants › Commands</sub>
 - [Saving](Getting-Started#saving) <sub>Getting started</sub>
 - [Saving and exporting](Design#saving-and-exporting) <sub>Design</sub>
 - [Saving and sharing](Presentation#saving-and-sharing) <sub>Presentation</sub>

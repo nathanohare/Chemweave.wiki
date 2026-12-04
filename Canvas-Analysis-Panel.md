@@ -85,7 +85,7 @@ Each nucleus keeps its own view while the window is open, and resizing the windo
 
 In a crowded group (long alkyl chains, cages), the weakest couplings to protons outside the group are left out so the spectrum stays quick to draw; equal couplings (as at the two ends of a symmetric molecule) are kept or left out together. Where a fluorine's coupling would be left out, the group is drawn as first-order multiplets instead, with every coupling, as on **Fast**.
 
-**Copy as Picture** copies the spectrum as it is shown (range and peak height); **Put on Canvas** adds it to the drawing as a picture.
+**Copy as Picture** copies the spectrum as it is shown (range and peak height); **Insert on Canvas** adds it to the drawing as a picture.
 
 Peaks on the predicted spectrum carry labels. In **Settings ▸ NMR Prediction**, pick any of the atoms, the shift (a range for a multiplet), the multiplicity, the number of H and the *J* values, the label size, and where the labels go: above each peak one part per line, all on one line along the top, or upright. With **show only the first part** checked, each peak shows just its first part until you hover it.
 
