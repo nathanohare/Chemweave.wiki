@@ -16,7 +16,7 @@
 Five more toolboxes stay hidden until you open them, and come out on their own while their kind of object is selected (and go away again after). One you open yourself stays open, and one you close stays closed until you select something else.
 
 - **Toolbox: Smart Schemes**: make, convert, ungroup and lay out (including Clean Up Cycle) Smart Schemes, with the stoichiometry table, Check Balance, Map Atoms and Animate.
-- **Toolbox: Diagrams**: energy, MO and torsional energy diagrams, orbitals, transition state brackets, and Newman projections. (Other diagrams are under **Insert ▸ Diagram** on the ribbon.)
+- **Toolbox: Diagrams**: energy and MO diagrams, torsional energy charts, orbitals, transition state brackets, and Newman projections. (Other diagrams are under **Insert ▸ Diagram** on the ribbon.)
 - **Toolbox: Tables and Charts**: tables, R-group and stoichiometry tables, charts, TLC plates and gels.
 - **Toolbox: Biopolymers**: Structure from Sequence and the amino acid, sugar and nucleic acid templates. (It has no object of its own, so it only opens from the menu.)
 - **Toolbox: Perspective and 3-D**: 3-D models, 3-D Rotation, Flatten, depth shading, chairs and ring flips, crystal structures, and the perspective, conformer and projection templates. It comes out for atoms with 3-D positions.
@@ -38,7 +38,7 @@ Five more toolboxes stay hidden until you open them, and come out on their own w
 - **Custom toolboxes**: **New** makes one (it floats over the drawing; dock it like any other). Type a **Name** to rename any toolbox, clear **Shown** to hide it, use ↑ and ↓ to move it up or down the View menu (and its place in a dock), and **Delete** to delete it. The Drawing Tools and the side panel can't be deleted. **Restore Deleted Toolboxes** brings back the app's own toolboxes and names.
 - A tool or command can be in as many toolboxes as you like.
 - Every change shows at once in the toolbox itself. **Undo** (or Ctrl+Z) takes changes back one at a time, and **Reset This Toolbox** puts a toolbox back as it came, grid and all. The grids are kept with your settings, so **Edit ▸ Settings File ▸ Export Settings** takes them to another computer.
-- Clear **Jiggle icons** to keep them still. They never jiggle when Windows is set to show fewer animations (Settings ▸ Accessibility ▸ Visual effects ▸ Animation effects off), or the same setting on a Mac.
+- Clear **Jiggle icons** to keep them still. They never jiggle when Windows is set to show fewer animations (Windows Settings ▸ Accessibility ▸ Visual effects ▸ Animation effects off), or the same setting on a Mac.
 
 The toolboxes come with only the commands that make or act on things: a command that edits or sets up one selected object (Edit Energy Diagram, Depth Shading Settings, Convert Diagram to Shapes and so on) is on that object's right-click menu. Each fills its grid, with no empty cells; Customize Toolboxes can put any command in Custom Toolbox or a toolbox of your own.
 

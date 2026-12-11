@@ -16,7 +16,7 @@ A button with **▾** after its name drops its commands down under it: click one
 - **Lab Calculator**, at the right end of the tabs just before the warnings, is there on every tab (in a narrow window it shows only its picture). It is also in **Chemistry ▸ Look Up**.
 - **Warnings**, at the far right of the tabs, counts the problems found in the drawing. Click it to see the list. Warnings and Analysis live only here in the Canvas, so the side panel keeps to Style.
 - **Analysis**, at the right end of the buttons, shows the formula and molecular weight of what is selected (or the whole drawing) on one line. Click it to see everything the Analysis panel has, and **Pop Out** to put that in a window of its own, which you can move anywhere or pin at the right.
-- **Settings ▸ Toolboxes and Ribbon** offers the **Simplified** ribbon (one row of buttons) instead of the **Classic** two rows. The Classic ribbon names each group under it, as the other modes' ribbons do; the Simplified one leaves the names out to save the height.
+- **Edit ▸ Settings ▸ Ribbon, Toolboxes and Bars** offers the **Simplified** ribbon (one row of buttons) instead of the **Classic** two rows. The Classic ribbon names each group under it, as the other modes' ribbons do; the Simplified one leaves the names out to save the height.
 
 
 ← [Canvas](Canvas) · [Toolbox](Canvas-Toolbox) →
