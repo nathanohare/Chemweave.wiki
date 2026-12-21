@@ -116,7 +116,7 @@ To make a custom template, select a structure and click the first button on the 
 ![A Diels–Alder reaction drawn with curved arrows: from each C=C of butadiene and acrolein to where a new bond forms, then the acrolein dragged away and back while the arrows follow it](https://raw.githubusercontent.com/nathanohare/Chemweave/main/docs/images/mechanism.gif)
 
 - **Arrow types:** every arrow is one of three kinds, and the Arrows palette is laid out under those headings.
-  - **Reaction**: reaction, dashed, hollow-headed, equilibrium, crossed-out and hashed-out arrows. Chemweave works out each one's starting materials, products and conditions, and plain reaction arrows show the dashed text guides for typing reagents.
+  - **Reaction**: reaction, dashed, hollow-headed, equilibrium, crossed-out and hashed-out arrows. Chemweave finds each one's starting materials, products and conditions, and plain reaction arrows show the dashed text guides for typing reagents.
   - **Mechanism**: the mechanism arrow (electron pair) and the fishhook arrow (one electron), each also S-shaped. They snap to where electrons come from and go, and **Draw Next Intermediate** draws the next step from them.
   - **Plain**: resonance (heads at both ends), retrosynthetic and dipole arrows. They have no starting materials or products, but Clean Up lines them up with the structures before and after them, and selecting one tints those structures lightly.
   - Change an arrow's type with **Type** in the Style panel or right-click ▸ **Arrow Type** (an arrow drawn as a reaction arrow can be made plain, say, so it is left out of the scheme). A curved arrow can be a mechanism or plain arrow.

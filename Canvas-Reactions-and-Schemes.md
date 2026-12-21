@@ -35,7 +35,7 @@ You can also color each atom and its partner the same, and mark bonds made in gr
 
 ### Lab Calculator
 
-**Lab Calculator…** works out the mass, millimoles and volume of a compound (neat, from its density, or as a solution of known molarity), with purity and equivalents; the mass to weigh out for a solution; and dilutions (c₁V₁ = c₂V₂, leave one box empty). Type in any box and the others follow; each box has its own units. The selected structure's molecular weight is filled in. It is also on the Canvas ribbon: at the right end of the tabs, on every tab, and in **Chemistry ▸ Look Up**.
+**Lab Calculator…** calculates the mass, millimoles and volume of a compound (neat, from its density, or as a solution of known molarity), with purity and equivalents; the mass to weigh out for a solution; and dilutions (c₁V₁ = c₂V₂, leave one box empty). Type in any box and the others follow; each box has its own units. The selected structure's molecular weight is filled in. It is also on the Canvas ribbon: at the right end of the tabs, on every tab, and in **Chemistry ▸ Look Up**.
 
 ### Number Compounds
 
