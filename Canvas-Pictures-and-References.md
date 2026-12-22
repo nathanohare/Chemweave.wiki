@@ -7,6 +7,8 @@
 
 A window shows each picture beside the structure read from it and its SMILES. Check each one: the chemistry engine checks every structure, and ones it can't read, ones with groups the app doesn't know, and ones the reader was unsure of are marked ⚠. Type a correction into the SMILES box and press Enter, clear ones you don't want, then **Place**.
 
+To convert what you drew in Chemweave with the Pen, see [Convert Ink with AI](Canvas-Toolbox#convert-ink-with-ai).
+
 Two readers can read pictures:
 
 - **The structure reader on this computer** (desktop app). Nothing is sent anywhere. The first time, it downloads about 140 MB once (the MolScribe model, MIT license). It reads printed structures well (most journal and patent drawings) but few hand drawings.

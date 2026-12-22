@@ -101,6 +101,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Conditional formatting](Spreadsheet#conditional-formatting) <sub>Spreadsheet › Formatting</sub>
 - [Conformers](Canvas-Chemistry-Menu#3-d-model) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [Connectors](Design#connectors) <sub>Design</sub>
+- [Convert Ink with AI](Canvas-Toolbox#convert-ink-with-ai) <sub>Canvas: Toolbox</sub>
 - [Coordination complexes](Canvas-Toolbox#metal-complexes) <sub>Canvas: Toolbox</sub>
 - [Copy and paste](Files-and-Sharing#copy-and-paste) <sub>Files and sharing</sub>
 - [Copy as SVG](Files-and-Sharing#copy-and-paste) <sub>Files and sharing</sub>
@@ -136,6 +137,8 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Document](Keyboard-and-Mouse#document) <sub>Keyboard and mouse › In a presentation, spreadsheet or document</sub>
 - [Double dagger (‡)](Canvas-Reactions-and-Schemes#transition-state-brackets-and-reaction-roles) <sub>Canvas: Reactions and schemes</sub>
 - [Dragging](Keyboard-and-Mouse#dragging) <sub>Keyboard and mouse</sub>
+- [Draw tab](Canvas-Toolbox#drawing-and-highlighting-by-hand) <sub>Canvas: Toolbox</sub>
+- [Drawing and highlighting by hand](Canvas-Toolbox#drawing-and-highlighting-by-hand) <sub>Canvas: Toolbox</sub>
 - [Drawing over a picture: Convert to Figure](Document#drawing-over-a-picture-convert-to-figure) <sub>Document › Structures and pictures in the text</sub>
 - [Drawing styles](Canvas-Page-and-Styles#drawing-styles) <sub>Canvas: Page, styles and colors</sub>
 
@@ -199,12 +202,16 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 ## H
 
 - [Hammett constants](Canvas-Chemistry-Menu#knowledge-base) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
+- [Hand-drawn schemes](Canvas-Toolbox#convert-ink-with-ai) <sub>Canvas: Toolbox</sub>
+- [Handwriting](Canvas-Toolbox#drawing-and-highlighting-by-hand) <sub>Canvas: Toolbox</sub>
+- [Handwritten structures](Canvas-Toolbox#convert-ink-with-ai) <sub>Canvas: Toolbox</sub>
 - [Hapto (η) bonds](Canvas-Toolbox#bonds-and-chains) <sub>Canvas: Toolbox</sub>
 - [Hazard pictograms](Canvas-Chemistry-Menu#pubchem) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [Header & Footer](Presentation#header-and-footer-date-and-slide-number) <sub>Presentation › Text</sub>
 - [Header and footer, date and slide number](Presentation#header-and-footer-date-and-slide-number) <sub>Presentation › Text</sub>
 - [Headers and footers on odd, even and first pages](Document#headers-and-footers-on-odd-even-and-first-pages) <sub>Document › Pages, columns, headers and footers</sub>
 - [Hidden slides](Presentation#hidden-slides) <sub>Presentation › Slides and layouts</sub>
+- [Highlighter](Canvas-Toolbox#drawing-and-highlighting-by-hand) <sub>Canvas: Toolbox</sub>
 - [Highlighter in the slide show](Presentation#laser-pointer-pen-and-highlighter) <sub>Presentation › Giving the show</sub>
 - [Highlighting atoms and bonds](Canvas-Chemistry-Menu#frames-highlights-and-fills) <sub>Canvas: Chemistry menu and warnings › The Chemistry menu</sub>
 - [Holding structures in a diagram](Design#holding-structures-in-a-diagram) <sub>Design › Diagrams</sub>
@@ -221,6 +228,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Importing each kind of data](SI-Import-with-AI#importing-each-kind-of-data) <sub>Importing an SI with AI</sub>
 - [In a presentation, spreadsheet or document](Keyboard-and-Mouse#in-a-presentation-spreadsheet-or-document) <sub>Keyboard and mouse</sub>
 - [Index](Document#index) <sub>Document</sub>
+- [Ink](Canvas-Toolbox#drawing-and-highlighting-by-hand) <sub>Canvas: Toolbox</sub>
 - [Ink](Presentation#laser-pointer-pen-and-highlighter) <sub>Presentation › Giving the show</sub>
 - [Insert ▸ Symbol (every mode)](Getting-Started#insert--symbol-every-mode) <sub>Getting started › A tour of the window</sub>
 - [Insert Function and the Formulas tab](Spreadsheet#insert-function-and-the-formulas-tab) <sub>Spreadsheet › Formulas</sub>
@@ -322,6 +330,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Page sizes](Design#page-sizes) <sub>Design</sub>
 - [Pages, columns, headers and footers](Document#pages-columns-headers-and-footers) <sub>Document</sub>
 - [Paragraphs and lists](Document#paragraphs-and-lists) <sub>Document</sub>
+- [Pen](Canvas-Toolbox#drawing-and-highlighting-by-hand) <sub>Canvas: Toolbox</sub>
 - [Pen and touch (tablets)](Keyboard-and-Mouse#pen-and-touch-tablets) <sub>Keyboard and mouse</sub>
 - [Pen in the slide show](Presentation#laser-pointer-pen-and-highlighter) <sub>Presentation › Giving the show</sub>
 - [Ph)](Canvas-Text-and-Captions#typing-an-atom-label) <sub>Canvas: Text and captions</sub>
@@ -342,6 +351,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Position, order, rotate and group](Document#position-order-rotate-and-group) <sub>Document › Structures and pictures in the text</sub>
 - [Posters](Design#ready-made-layouts) <sub>Design</sub>
 - [PowerPoint keys](Keyboard-and-Mouse#in-a-presentation-spreadsheet-or-document) <sub>Keyboard and mouse</sub>
+- [Practice resonance structures](Canvas-Toolbox#resonance-structures) <sub>Canvas: Toolbox</sub>
 - [Predicted NMR](Canvas-Analysis-Panel#predicted-nmr) <sub>Canvas: Analysis panel</sub>
 - [Preferences](Getting-Started#edit--settings) <sub>Getting started</sub>
 - [Presentation](Keyboard-and-Mouse#presentation) <sub>Keyboard and mouse › In a presentation, spreadsheet or document</sub>
@@ -381,6 +391,8 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Rehearse Timings and Record](Presentation#rehearse-timings-and-record) <sub>Presentation › Giving the show</sub>
 - [Reporting a problem with the window or a file](Troubleshooting#reporting-a-problem-with-the-window-or-a-file) <sub>Troubleshooting</sub>
 - [Resizing with handles](Keyboard-and-Mouse#resizing-with-handles) <sub>Keyboard and mouse</sub>
+- [Resonance hybrid](Canvas-Toolbox#resonance-structures) <sub>Canvas: Toolbox</sub>
+- [Resonance structures](Canvas-Toolbox#resonance-structures) <sub>Canvas: Toolbox</sub>
 - [Restrict Editing and form fields](Document#restrict-editing-and-form-fields) <sub>Document</sub>
 - [Reusing slides from another file](Presentation#reusing-slides-from-another-file) <sub>Presentation › Slides and layouts</sub>
 - [Rf values](Canvas-Reactions-and-Schemes#tlc-plates-and-gels) <sub>Canvas: Reactions and schemes</sub>
@@ -424,7 +436,6 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [SI Compound](Document#linking-a-manuscript-to-its-si-project) <sub>Document › Compound numbers</sub>
 - [SI Reference](Document#linking-a-manuscript-to-its-si-project) <sub>Document › Compound numbers</sub>
 - [Side panel on the right](Getting-Started#the-side-panel-on-the-right) <sub>Getting started › A tour of the window</sub>
-- [Sketching with the pen](Keyboard-and-Mouse#sketching-with-the-pen) <sub>Keyboard and mouse › Pen and touch (tablets)</sub>
 - [Slide backgrounds](Presentation#slide-backgrounds) <sub>Presentation</sub>
 - [Slide list](Presentation#the-slide-list) <sub>Presentation › Slides and layouts</sub>
 - [Slide master](Presentation#the-slide-master) <sub>Presentation</sub>
@@ -474,6 +485,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Structures in table cells](Document#structures-in-table-cells) <sub>Document › Tables</sub>
 - [Structures on slides](Presentation#structures-on-slides) <sub>Presentation</sub>
 - [Styles](Document#styles) <sub>Document</sub>
+- [Stylus](Canvas-Toolbox#drawing-and-highlighting-by-hand) <sub>Canvas: Toolbox</sub>
 - [Supporting the project](Feedback#supporting-the-project) <sub>Feedback, problems and ideas</sub>
 
 ## T
@@ -548,6 +560,7 @@ Every topic in the guide, A to Z. Ctrl+F (Cmd+F on a Mac) finds a word on this p
 - [Working with cells](Spreadsheet#working-with-cells) <sub>Spreadsheet</sub>
 - [Workspaces](Files-and-Sharing#workspaces) <sub>Files and sharing</sub>
 - [Wrapping and text boxes](Document#wrapping-and-text-boxes) <sub>Document › Structures and pictures in the text</sub>
+- [Writing in text boxes](Keyboard-and-Mouse#writing-in-text-boxes) <sub>Keyboard and mouse › Pen and touch (tablets)</sub>
 
 ## X
 

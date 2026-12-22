@@ -14,7 +14,7 @@ Select a structure and the **Analysis** panel shows the list below. In the Canva
 - exact mass and molecular weight;
 - the m/z of the ion selected in the list on its own row ([M+H]⁺, [M+Na]⁺, [M−H]⁻ and so on), with an **HRMS text** button at the end of the row;
 - elemental analysis (percentages), with an **Anal. text** button at the end of the row;
-- bench values: density, boiling and melting points, and (when turned on) vapor pressure at 25 °C, flash point and refractive index. Once the structure has been looked up on PubChem these are the measured values (marked **PubChem**); before that they are estimates (marked *est.*): density by Girolami's method (J. Chem. Educ. 1994, 71, 962, typically within 0.05 g/mL), boiling and melting points by Joback's method, and vapor pressure from the boiling point;
+- bench values: density, boiling and melting points, and (when turned on) vapor pressure at 25 °C, flash point and refractive index. Once the structure has been looked up on PubChem these are the measured values (marked **PubChem**); before that they are estimates (marked *est.*): density by Girolami's method (J. Chem. Educ. 1994, 71, 962, typically within 0.05 g/mL), boiling and melting points by Joback's method, and vapor pressure from the boiling point. A boiling point PubChem gives only under vacuum is converted to 1 atm and shown in italics as an estimate; its tooltip gives the measured temperature and pressure;
 - any of the properties as a row of its own (cLogP, tPSA, H-bond donors and acceptors, logS, pKa and so on), when you turn it on;
 - lab calculations: one is there to start with, the mass and volume of 0.5 mmol of the selection (see below);
 - **Isotope pattern**: the peaks of that ion, drawn and listed (useful for Cl, Br and metals such as Pd, Ru, Ir and Pt). Every element with a stable isotope is known, so only Tc, Pm and the radioactive heavy elements give no pattern;
@@ -77,7 +77,7 @@ Above the list is the predicted spectrum. Hover a row to see its peaks, or a pea
 - **Peak height (intensity)**: the mouse wheel over the spectrum, or a pinch on a trackpad or touch screen, makes the peaks taller or shorter; the baseline stays where it is and the ppm range doesn't change. Without a wheel: **+** and **−** in the bar (or the + and − keys), the Up and Down arrows once the spectrum has been clicked, or drag up or down along the spectrum's left edge.
 - **Move along** while zoomed in: Shift+drag, drag the ppm scale under the spectrum, scroll sideways on a trackpad, or the Left and Right arrows once the spectrum has been clicked. It stops at the ends of the spectrum, and the peak heights are fitted again to the range now showing (keeping any intensity you set). A range with no peaks says so.
 
-Each nucleus keeps its own view while the window is open, and resizing the window keeps the ppm range shown; a new prediction or another structure starts from the full spectrum again. The trace is maroon, or dark blue if you prefer (**Spectrum color** in **Settings ▸ NMR Prediction**), drawn just above the ppm axis. Pick the spectrometer frequency (300–800 MHz) and the quality (**Settings ▸ NMR Prediction** sets it too):
+Each nucleus keeps its own view while the window is open, and resizing the window keeps the ppm range shown; a new prediction or another structure starts from the full spectrum again. The trace is maroon, or dark blue if you prefer (**Spectrum color** in **Settings ▸ NMR Prediction**), drawn just above the ppm axis. Pick the spectrometer frequency (300–800 MHz; the panel's small spectrum follows it) and the quality (**Settings ▸ NMR Prediction** sets it too):
 
 - **Fast**: first-order multiplets;
 - **Balanced** (default): coupled protons simulated exactly in groups of up to 8, so roofing and second-order patterns such as AA′XX′ look as they would measured;
@@ -91,7 +91,7 @@ Peaks on the predicted spectrum carry labels. In **Settings ▸ NMR Prediction**
 
 **Check Data** compares your measured peak list with the prediction. Paste the list as an SI writes it, for example `1H NMR (400 MHz, CDCl3) δ 7.30 (d, J = 8.7 Hz, 2H), …` (a ¹H and a ¹³C list in one paragraph both count) and click **Check**. Each measured peak is matched to the atoms it most likely belongs to, and the panel lists what needs a look:
 
-- how many predicted signals were found, and whether the integrals add up to the structure's hydrogens;
+- how many predicted signals were found, and whether the integrals add up to the structure's hydrogens (a peak with no integral counts as 0 H, and is named);
 - peaks with no match in the structure, named when they sit on the solvent's residual or water peak, or a shift in a table you imported into the Knowledge Base (such as your copy of a published impurity table);
 - peaks further from their prediction than the expected error allows;
 - predicted signals with no peak (OH and NH are only noted, since they exchange);
@@ -104,6 +104,8 @@ Hover a line to see its atoms. The **⤢** window then shows the measured list a
 ## Mass fragmentation
 
 Pick the mass fragmentation tool (the dashed line through a bond) and drag a line across one or more bonds, or click a single bond. A dashed line is drawn and each piece gets a caption with its formula and exact mass, placed clear of the structure. They are ordinary captions, so you can move or retype them.
+
+A group on a variable attachment (a bond that ends in the middle of a ring) is weighed on one of that ring's atoms, in place of one of its hydrogens, so it goes with the ring's piece. No line is drawn, and a message says why, when the line breaks that ring itself, as which piece the group is in then depends on where it is, or when the ring has no hydrogen left for it.
 
 
 ← [Page, styles and colors](Canvas-Page-and-Styles) · [Canvas](Canvas) · [Pictures, hand drawings and references](Canvas-Pictures-and-References) →
